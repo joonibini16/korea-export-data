@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:52:44+00:00",
+  "updated": "2026-11-30T12:37:13+00:00",
   "targets": 25,
   "bonds": {
     "CORZ": {
@@ -14,18 +14,15 @@
     },
     "APLD": {
       "name": "어플라이드 디지털",
-      "state": "no matching traded issue",
-      "matches": 0
+      "state": "error"
     },
     "CIFR": {
       "name": "사이퍼 마이닝",
-      "state": "no matching traded issue",
-      "matches": 0
+      "state": "error"
     },
     "WULF": {
       "name": "테라울프",
-      "state": "no matching traded issue",
-      "matches": 0
+      "state": "error"
     },
     "BEIGNET": {
       "name": "메타 하이페리온 SPV",
@@ -84,8 +81,8 @@
       "cusip": "24703DBL4",
       "coupon": 5.75,
       "maturity": "2033-02-01",
-      "n": 952,
-      "latest": "2026-11-25"
+      "n": 953,
+      "latest": "2026-11-27"
     },
     "INTC": {
       "name": "인텔",
@@ -94,8 +91,8 @@
       "cusip": "458140BH2",
       "coupon": 2.45,
       "maturity": "2029-11-15",
-      "n": 1227,
-      "latest": "2026-11-25"
+      "n": 1228,
+      "latest": "2026-11-27"
     },
     "AMD": {
       "name": "AMD",
@@ -104,8 +101,8 @@
       "cusip": "007903BF3",
       "coupon": 3.924,
       "maturity": "2032-06-01",
-      "n": 1069,
-      "latest": "2026-11-25"
+      "n": 1070,
+      "latest": "2026-11-27"
     },
     "QCOM": {
       "name": "퀄컴",
@@ -119,13 +116,11 @@
     },
     "TSM": {
       "name": "TSMC",
-      "state": "no matching traded issue",
-      "matches": 0
+      "state": "error"
     },
     "IRM": {
       "name": "아이언 마운틴",
-      "state": "no matching traded issue",
-      "matches": 0
+      "state": "error"
     },
     "EQIX": {
       "name": "에퀴닉스",
@@ -134,13 +129,12 @@
       "cusip": "29444UBE5",
       "coupon": 3.2,
       "maturity": "2029-11-18",
-      "n": 1225,
-      "latest": "2026-11-25"
+      "n": 1226,
+      "latest": "2026-11-27"
     },
     "DLR": {
       "name": "디지털 리얼티",
-      "state": "no matching traded issue",
-      "matches": 0
+      "state": "error"
     },
     "TLN": {
       "name": "탈렌",
@@ -179,8 +173,8 @@
       "cusip": "210385AC4",
       "coupon": 5.8,
       "maturity": "2033-03-01",
-      "n": 904,
-      "latest": "2026-11-25"
+      "n": 905,
+      "latest": "2026-11-27"
     },
     "SOFTBANK": {
       "name": "소프트뱅크그룹",
@@ -199,8 +193,8 @@
       "cusip": "095924AD8",
       "coupon": 6.5,
       "maturity": "2029-10-15",
-      "n": 122,
-      "latest": "2026-11-25"
+      "n": 123,
+      "latest": "2026-11-27"
     },
     "OBDC": {
       "name": "블루아울 캐피털",
@@ -213,6 +207,13 @@
       "matches": 0
     }
   },
-  "errors": [],
-  "rows": 7201
+  "errors": [
+    "APLD: The read operation timed out ",
+    "CIFR: The read operation timed out ",
+    "WULF: The read operation timed out ",
+    "TSM: The read operation timed out ",
+    "IRM: The read operation timed out ",
+    "DLR: The read operation timed out "
+  ],
+  "rows": 7207
 }
