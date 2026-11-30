@@ -1491,6 +1491,8 @@ date,series,value,unit,source
 2026-11-22,or_tokens_t,27.5161,조 토큰,OpenRouter rankings(view=day) · api/v1/models 가격
 2026-11-23,ddr4_16gb_chip_spot,78.5,USD/칩,DRAMeXchange(TrendForce) 현물가 세션 평균
 2026-11-23,ddr5_16gb_chip_spot,60.7,USD/칩,DRAMeXchange(TrendForce) 현물가 세션 평균
+2026-11-23,ddr5_rdimm32_spot,1645,USD/모듈,DRAMeXchange(TrendForce) 현물가 세션 평균
+2026-11-23,ddr5_udimm16_spot,244.333,USD/모듈,DRAMeXchange(TrendForce) 현물가 세션 평균
 2026-11-23,gpu_a100_ornn,0.98,USD/GPU·시간,"Ornn Data — Ornn Compute Price Index (OCPI), settled (used with permission)"
 2026-11-23,gpu_a100_runpod_comm,1.39,USD/GPU·시간,RunPod 공시가(Community Cloud)
 2026-11-23,gpu_a100_runpod_secure,2.19,USD/GPU·시간,RunPod 공시가(Secure Cloud)
@@ -1691,21 +1693,29 @@ date,series,value,unit,source
 2026-11-29,or_prompt_share,98.1779,%,OpenRouter rankings(view=day) · api/v1/models 가격
 2026-11-29,or_spend_musd,8.52162,백만 달러(추정),OpenRouter rankings(view=day) · api/v1/models 가격
 2026-11-29,or_tokens_t,36.611,조 토큰,OpenRouter rankings(view=day) · api/v1/models 가격
+2026-11-30,ddr4_16gb_chip_spot,76.125,USD/칩,DRAMeXchange(TrendForce) 현물가 세션 평균
+2026-11-30,ddr5_16gb_chip_spot,60,USD/칩,DRAMeXchange(TrendForce) 현물가 세션 평균
 2026-11-30,gpu_a100_runpod_comm,1.39,USD/GPU·시간,RunPod 공시가(Community Cloud)
 2026-11-30,gpu_a100_runpod_secure,2.19,USD/GPU·시간,RunPod 공시가(Secure Cloud)
-2026-11-30,gpu_a100_vast,0.845185,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-11-30,gpu_a100_vast_n,46,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,gpu_a100_vast,0.982,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,gpu_a100_vast_n,40,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
 2026-11-30,gpu_b200_runpod_comm,5.98,USD/GPU·시간,RunPod 공시가(Community Cloud)
 2026-11-30,gpu_b200_runpod_secure,8.99,USD/GPU·시간,RunPod 공시가(Secure Cloud)
-2026-11-30,gpu_b200_vast,10.0003,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-11-30,gpu_b200_vast_n,18,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,gpu_b200_vast,10.0004,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,gpu_b200_vast_n,16,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
 2026-11-30,gpu_h100_runpod_comm,2.69,USD/GPU·시간,RunPod 공시가(Community Cloud)
 2026-11-30,gpu_h100_runpod_secure,4.39,USD/GPU·시간,RunPod 공시가(Secure Cloud)
-2026-11-30,gpu_h100_vast,1.78778,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-11-30,gpu_h100_vast_n,13,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-11-30,gpu_h200_vast,5.15954,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-11-30,gpu_h200_vast_n,20,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,gpu_h100_vast,1.7875,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,gpu_h100_vast_n,16,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,gpu_h200_vast,5.26343,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,gpu_h200_vast_n,17,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
 2026-11-30,gpu_rtx5090_runpod_comm,0.69,USD/GPU·시간,RunPod 공시가(Community Cloud)
 2026-11-30,gpu_rtx5090_runpod_secure,1.39,USD/GPU·시간,RunPod 공시가(Secure Cloud)
-2026-11-30,gpu_rtx5090_vast,0.611481,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,gpu_rtx5090_vast,0.601074,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
 2026-11-30,gpu_rtx5090_vast_n,64,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-11-30,or_models,651,개,OpenRouter rankings(view=day) · api/v1/models 가격
+2026-11-30,or_price_per_m,0.231265,USD/백만 토큰,OpenRouter rankings(view=day) · api/v1/models 가격
+2026-11-30,or_priced_cover,97.0169,%,OpenRouter rankings(view=day) · api/v1/models 가격
+2026-11-30,or_prompt_share,98.1796,%,OpenRouter rankings(view=day) · api/v1/models 가격
+2026-11-30,or_spend_musd,8.71923,백만 달러(추정),OpenRouter rankings(view=day) · api/v1/models 가격
+2026-11-30,or_tokens_t,37.7024,조 토큰,OpenRouter rankings(view=day) · api/v1/models 가격
