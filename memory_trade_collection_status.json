@@ -1,10 +1,19 @@
 {
-  "checked_at": "2026-11-29T20:45:45.353934+00:00",
-  "end_month": "202610",
-  "expected": 164,
+  "checked_at": "2026-12-01T02:50:53.575043+00:00",
+  "end_month": "202611",
+  "expected": 166,
   "rows": 164,
-  "received": 6,
-  "missing": [],
+  "received": 20,
+  "missing": [
+    {
+      "month": "2026.11",
+      "hs_code": "8473304060"
+    },
+    {
+      "month": "2026.11",
+      "hs_code": "8523511000"
+    }
+  ],
   "failures": [],
   "source": "https://www.data.go.kr/data/15100475/openapi.do",
   "note": "한국 수입통계·상대국 VN. 빈 응답을 0으로 보완하지 않음. 수입금액 CIF·수출금액 FOB·순중량 KG."
