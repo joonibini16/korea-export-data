@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T05:32:35",
+ "updated": "2026-12-02T18:14:14",
  "companies": {
   "NVDA": "27 quarters · profit 81 · seg-op 4 · axes ProductOrServiceAxis(27)",
   "AMD": "26 quarters · profit 105 · seg-op 11 · axes StatementBusinessSegmentsAxis(26)",
@@ -51,7 +51,7 @@
   "CVX": "0 quarters · profit 33 · seg-op 0 · axes ",
   "SHEL": "0 filings, no segment facts",
   "JPM": "4 quarters · profit 7 · seg-op 0 · axes StatementBusinessSegmentsAxis(4)",
-  "WMT": "15 quarters · profit 32 · seg-op 8 · axes StatementBusinessSegmentsAxis(15)",
+  "WMT": "16 quarters · profit 34 · seg-op 8 · axes StatementBusinessSegmentsAxis(16)",
   "JNJ": "34 quarters · profit 70 · seg-op 5 · axes StatementBusinessSegmentsAxis(34)",
   "AZN": "0 filings, no segment facts",
   "SPCX": "4 quarters · profit 8 · seg-op 4 · axes StatementBusinessSegmentsAxis(4)",
