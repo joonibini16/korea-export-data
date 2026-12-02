@@ -1,5 +1,5 @@
 {
- "run": "2026-12-01T18:10:23+09:00",
+ "run": "2026-12-02T16:25:23+09:00",
  "steps": [
   {
    "step": "login",
@@ -22,21 +22,21 @@
     "MKTCAP"
    ],
    "row": {
-    "TRD_DD": "2026/12/01",
-    "CLSPRC_IDX": "5,284.58",
+    "TRD_DD": "2026/12/02",
+    "CLSPRC_IDX": "5,348.86",
     "FLUC_TP_CD": "1",
-    "PRV_DD_CMPR": "63.41",
-    "UPDN_RATE": "1.21",
-    "OPNPRC_IDX": "5,275.40",
-    "HGPRC_IDX": "5,393.06",
-    "LWPRC_IDX": "5,220.55"
+    "PRV_DD_CMPR": "64.28",
+    "UPDN_RATE": "1.22",
+    "OPNPRC_IDX": "5,383.17",
+    "HGPRC_IDX": "5,461.10",
+    "LWPRC_IDX": "5,307.91"
    }
   },
   {
    "step": "mdc",
    "market": "KOSPI",
    "year": 2026,
-   "rows": 11
+   "rows": 12
   },
   {
    "step": "sample",
@@ -55,26 +55,26 @@
     "MKTCAP"
    ],
    "row": {
-    "TRD_DD": "2026/12/01",
-    "CLSPRC_IDX": "731.72",
-    "FLUC_TP_CD": "2",
-    "PRV_DD_CMPR": "-4.83",
-    "UPDN_RATE": "-0.66",
-    "OPNPRC_IDX": "736.12",
-    "HGPRC_IDX": "747.55",
-    "LWPRC_IDX": "730.91"
+    "TRD_DD": "2026/12/02",
+    "CLSPRC_IDX": "732.20",
+    "FLUC_TP_CD": "1",
+    "PRV_DD_CMPR": "0.48",
+    "UPDN_RATE": "0.07",
+    "OPNPRC_IDX": "740.56",
+    "HGPRC_IDX": "749.84",
+    "LWPRC_IDX": "729.75"
    }
   },
   {
    "step": "mdc",
    "market": "KOSDAQ",
    "year": 2026,
-   "rows": 11
+   "rows": 12
   }
  ],
- "rows": 13266,
+ "rows": 13268,
  "last": {
-  "KOSPI": "2026-12-01",
-  "KOSDAQ": "2026-12-01"
+  "KOSPI": "2026-12-02",
+  "KOSDAQ": "2026-12-02"
  }
 }
