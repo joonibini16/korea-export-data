@@ -14,6 +14,11 @@
 <h1 id="ttl" data-upd="since_base.json"><span class="bd">2026-07-30</span> 종가 대비 현재가 · 올해 고점 대비 · 전 종목</h1>
 <div class="mt" id="baseSel" style="margin-bottom:6px"><a href="./since.html" data-b="today">당일 (전일 종가 대비)</a><a href="./since.html?base=0730" data-b="0730">7/30 종가 대비</a><a href="./since.html?base=1016" data-b="1016">10/16 종가 대비</a><a href="./since.html?base=1026" data-b="1026">10/26 종가 대비</a><a href="./since.html?base=1126" data-b="1126">11/26 종가 대비</a></div>
 <p class="muted" id="meta">불러오는 중…</p>
+<style>#ma20 button.on{background:#2563eb!important;color:#fff!important;border-color:#2563eb!important;font-weight:700}</style><section class="panel" id="ma20"><h2>20주선 돌파 종목 · 일자별</h2>
+<p class="muted" style="margin-top:-4px">그날 종가가 20주 이동평균선(주봉 수정종가, 이번 주는 그날 종가)을 <b>새로 넘어선</b> 종목(직전 거래일엔 아래). 하향 이탈은 반대. 시가총액 큰 순. 장중에는 '오늘(실시간)'이 현재가로 계산되고, 장 마감 후 확정 목록으로 바뀝니다.</p>
+<div class="ctl"><span class="seg2" id="m2k"><button data-k="up" class="on">돌파</button><button data-k="dn">하향 이탈</button></span><label>시가총액<select id="m2cap"><option value="0">전체</option><option value="1000">1,000억 이상</option><option value="5000" selected>5,000억 이상</option><option value="10000">1조 이상</option></select></label><span class="muted" id="m2cnt"></span></div>
+<div class="ctl seg2" id="m2d" style="flex-wrap:wrap;gap:4px 0"></div>
+<div class="tw" style="max-height:420px"><table class="kt" id="m2t"></table></div></section>
 <section class="panel" id="lookup"><h2>종목 검색 · 기준일별 등락률 한눈에</h2>
 <div class="ctl" style="position:relative"><input id="lq" type="search" placeholder="종목명 또는 코드 (코스피·코스닥 전체)" autocomplete="off" style="min-width:320px"><div id="lsug" class="lsug" hidden></div><span class="muted">여러 종목은 쉼표로 구분 (예: 삼성전자, 000660, 한미반도체)</span></div>
 <div class="ctl" id="lper"><span class="muted">기간 비교</span><span class="seg2">
@@ -95,6 +100,22 @@
   $('more').hidden=F.length<=lim;
   $('tbl').querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;if(k==='bar')return;if(sortK===k)sortD=-sortD;else{sortK=k;sortD=typeof R[0]?.[k]==='string'?1:-1;}table();});
  }
+ // 20주선 돌파 일자별
+ (async()=>{let B;try{B=await (await fetch('ma20_breaks.json?v='+Date.now(),{cache:'no-store'})).json();}catch(e){$('ma20').hidden=true;return;}
+  const days=Object.keys(B.days).sort().reverse().slice(0,15),ts=(TS()||'').slice(0,10);let K='up',sel=null;
+  if(ts&&ts>days[0]&&Object.keys(WM).length){const up=[],dn=[],mon=new Date(ts+'T00:00:00Z').getUTCDay()===1;
+   [...rows1('KOSPI'),...rows1('KOSDAQ')].forEach(r=>{if(!r.w||!r.price||r.day_chg_pct==null)return;const pv=r.price/(1+r.day_chg_pct/100),w=W20(r.code,r.price);if(!w)return;
+    const a=w.gap>=0;let bb;
+    if(mon){const c=[...WM[r.code][1]];if(wkOf(ts.replace(/-/g,''))===wkOf(WM[r.code][0]))c.pop();const L=c.length-1;if(L<19)return;bb=c[L]>=c.slice(L-19).reduce((x,y)=>x+y,0)/20;}  // 월요일: 직전 거래일 = 지난주 주봉 확정치
+    else{const wp=W20(r.code,pv);if(!wp)return;bb=wp.gap>=0;}
+    if(a===bb)return;(a?up:dn).push([r.code,r.name,r.mk==='KOSPI'?'P':'Q',+w.gap.toFixed(2),r.day_chg_pct,r.cap_eok]);});
+   [up,dn].forEach(L=>L.sort((x,y)=>(y[5]||0)-(x[5]||0)));B.days['live']={up,dn};days.unshift('live');}
+  const draw=()=>{const cap=+$('m2cap').value,L=d=>(B.days[d][K]||[]).filter(x=>(x[5]||0)>=cap);sel=sel||days[0];
+   $('m2d').innerHTML=days.map(d=>`<button data-d="${d}" class="${d===sel?'on':''}">${d==='live'?'오늘(실시간)':d.slice(5).replace('-','/')} <span style="opacity:.7">${L(d).length}</span></button>`).join('');
+   $('m2d').querySelectorAll('button').forEach(b=>b.onclick=()=>{sel=b.dataset.d;draw();});
+   const R=L(sel);$('m2cnt').textContent=`${sel==='live'?'오늘(실시간)':sel} · ${R.length}종목`+(sel==='live'?' · 현재가 '+(TS()||'').slice(11,16):'');
+   $('m2t').innerHTML='<thead><tr><th>#</th><th class="l">종목</th><th>시장</th><th>시가총액(억)</th><th>그날 등락</th><th>20주선 이격</th></tr></thead><tbody>'+(R.length?R.map((x,i)=>`<tr><td>${i+1}</td><td class="l"><a href="https://m.stock.naver.com/domestic/stock/${x[0]}/total" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${x[1]}</a> <span class="muted" style="font-size:11px">${x[0]}</span></td><td class="muted">${x[2]==='P'?'코스피':'코스닥'}</td><td>${fmt(x[5])}</td><td class="${cl(x[4])}">${pc(x[4])}</td><td class="${cl(x[3])}">${pc(x[3])}</td></tr>`).join(''):'<tr><td colspan="6" class="muted">해당 종목 없음</td></tr>')+'</tbody>';};
+  $('m2k').onclick=e=>{const b=e.target.closest('button');if(!b)return;K=b.dataset.k;$('m2k').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));draw();};$('m2cap').oninput=draw;draw();})();
  $('mkt').onclick=e=>{const b=e.target.closest('button');if(!b)return;M=b.dataset.m;$('mkt').querySelectorAll('button').forEach(x=>{x.classList.toggle('on',x===b);x.classList.toggle('active',x===b);x.style.background=x===b?'#2563eb':'';x.style.color=x===b?'#fff':'';});$('grp').value='';lim=200;render();};
  ['q','grp','cap','dir'].forEach(id=>$(id).addEventListener('input',()=>{lim=200;table();}));$('more').onclick=()=>{lim+=300;table();};
  render();
