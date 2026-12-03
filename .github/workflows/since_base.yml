@@ -1,4 +1,4 @@
-name: Since-base price change (2026-07-30, 10-16, 10-26)
+name: Since-base price change (2026-07-30, 10-16, 10-26, 11-26)
 on:
   workflow_dispatch:
   push:
