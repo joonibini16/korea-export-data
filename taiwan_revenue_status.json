@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T11:33:34+0900",
+ "updated_at": "2026-12-05T04:00:27+0900",
  "range": [
   "2015.01",
   "2026.11"
@@ -10,7 +10,7 @@
   {
    "month": "2026.11",
    "market": "sii+otc",
-   "error": "NOT_IN_TABLE 1503,1513,1519,1815,2303,2308,2313,2317,2327,2330,2344,2345,2351,2353,2357,2368,2376,2382,2383,2449,2454,2492,3008,3017,3037,3044,3090,3167,3189,3231,3645,3711,3715,4958,5274,5340,5439,5469,5498,6209,6213,6274,6488,6515,6669,6805,8021,8070,8299,8358"
+   "error": "NOT_IN_TABLE 1503,1513,1519,1815,2308,2317,2327,2330,2345,2351,2353,2357,2368,2376,2382,2449,2454,2492,3008,3017,3037,3044,3231,3645,3711,3715,5340,5439,5469,5498,6209,6488,6515,6669,6805,8021,8299,8358"
   }
  ],
  "coverage": [
@@ -28,13 +28,11 @@
   {
    "company_id": "2303",
    "name": "UMC",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "2454",
@@ -59,13 +57,11 @@
   {
    "company_id": "2344",
    "name": "Winbond",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "3711",
@@ -103,13 +99,11 @@
   {
    "company_id": "3189",
    "name": "Kinsus",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "8046",
@@ -134,13 +128,11 @@
   {
    "company_id": "2383",
    "name": "Elite Material",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "2327",
@@ -255,13 +247,11 @@
   {
    "company_id": "5274",
    "name": "Aspeed",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "6515",
@@ -410,46 +400,38 @@
   {
    "company_id": "2313",
    "name": "Compeq",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "4958",
    "name": "Zhen Ding",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "6274",
    "name": "TUC",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "6213",
    "name": "ITEQ",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "1815",
@@ -509,13 +491,11 @@
   {
    "company_id": "3167",
    "name": "Ta Liang",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "2345",
@@ -542,13 +522,11 @@
   {
    "company_id": "3090",
    "name": "Nichidenbo",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "3645",
@@ -586,13 +564,11 @@
   {
    "company_id": "8070",
    "name": "CWTC (Chang Wah Technology)",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "2351",
