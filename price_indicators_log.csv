@@ -1873,19 +1873,25 @@ date,series,value,unit,source
 2026-12-05,or_tokens_t,27.2918,조 토큰,OpenRouter rankings(view=day) · api/v1/models 가격
 2026-12-06,gpu_a100_runpod_comm,1.39,USD/GPU·시간,RunPod 공시가(Community Cloud)
 2026-12-06,gpu_a100_runpod_secure,2.19,USD/GPU·시간,RunPod 공시가(Secure Cloud)
-2026-12-06,gpu_a100_vast,0.821759,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-12-06,gpu_a100_vast_n,56,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,gpu_a100_vast,0.92125,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,gpu_a100_vast_n,64,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
 2026-12-06,gpu_b200_runpod_comm,5.98,USD/GPU·시간,RunPod 공시가(Community Cloud)
 2026-12-06,gpu_b200_runpod_secure,8.99,USD/GPU·시간,RunPod 공시가(Secure Cloud)
-2026-12-06,gpu_b200_vast,8.75039,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-12-06,gpu_b200_vast_n,12,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,gpu_b200_vast,10.0003,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,gpu_b200_vast_n,13,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
 2026-12-06,gpu_h100_runpod_comm,2.69,USD/GPU·시간,RunPod 공시가(Community Cloud)
 2026-12-06,gpu_h100_runpod_secure,4.39,USD/GPU·시간,RunPod 공시가(Secure Cloud)
-2026-12-06,gpu_h100_vast,3.33361,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-12-06,gpu_h100_vast_n,10,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-12-06,gpu_h200_vast,4.60775,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
-2026-12-06,gpu_h200_vast_n,25,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,gpu_h100_vast,3.33444,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,gpu_h100_vast_n,14,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,gpu_h200_vast,4.80428,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,gpu_h200_vast_n,14,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
 2026-12-06,gpu_rtx5090_runpod_comm,0.69,USD/GPU·시간,RunPod 공시가(Community Cloud)
 2026-12-06,gpu_rtx5090_runpod_secure,1.39,USD/GPU·시간,RunPod 공시가(Secure Cloud)
-2026-12-06,gpu_rtx5090_vast,0.592593,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,gpu_rtx5090_vast,0.542593,USD/GPU·시간,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
 2026-12-06,gpu_rtx5090_vast_n,64,매물 수,Vast.ai 대여 가능 on-demand 매물 GPU당 시간당 가격 중앙값
+2026-12-06,or_models,647,개,OpenRouter rankings(view=day) · api/v1/models 가격
+2026-12-06,or_price_per_m,0.462184,USD/백만 토큰,OpenRouter rankings(view=day) · api/v1/models 가격
+2026-12-06,or_priced_cover,95.8454,%,OpenRouter rankings(view=day) · api/v1/models 가격
+2026-12-06,or_prompt_share,97.8165,%,OpenRouter rankings(view=day) · api/v1/models 가격
+2026-12-06,or_spend_musd,11.2086,백만 달러(추정),OpenRouter rankings(view=day) · api/v1/models 가격
+2026-12-06,or_tokens_t,24.2513,조 토큰,OpenRouter rankings(view=day) · api/v1/models 가격
