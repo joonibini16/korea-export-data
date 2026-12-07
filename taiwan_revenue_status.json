@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T03:43:18+0900",
+ "updated_at": "2026-12-07T19:32:25+0900",
  "range": [
   "2015.01",
   "2026.11"
@@ -10,7 +10,7 @@
   {
    "month": "2026.11",
    "market": "sii+otc",
-   "error": "NOT_IN_TABLE 1503,1513,1519,1815,2308,2327,2330,2345,2351,2353,2357,2368,2376,2382,2449,2454,2492,3017,3037,3044,3231,3645,3711,3715,5340,5439,5469,5498,6209,6488,6515,6669,6805,8021,8299,8358"
+   "error": "NOT_IN_TABLE 1503,1513,1519,1815,2308,2327,2330,2351,2353,2357,2368,2382,2454,2492,3037,3044,3231,3645,3711,3715,5340,5439,5469,5498,6488,6669,8299,8358"
   }
  ],
  "coverage": [
@@ -223,13 +223,11 @@
   {
    "company_id": "2449",
    "name": "KYEC",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "8299",
@@ -254,10 +252,10 @@
   {
    "company_id": "6515",
    "name": "WinWay",
-   "months": 93,
+   "months": 94,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
+   "last": "2026.11",
    "missing": [
     "2015.07",
     "2015.08",
@@ -321,35 +319,29 @@
   {
    "company_id": "2376",
    "name": "Gigabyte",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "3017",
    "name": "AVC (Asia Vital Components)",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "6805",
    "name": "Fositek",
-   "months": 74,
+   "months": 75,
    "expected": 75,
    "first": "2020.09",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "3044",
@@ -467,13 +459,11 @@
   {
    "company_id": "8021",
    "name": "Topoint",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "5498",
@@ -498,13 +488,11 @@
   {
    "company_id": "2345",
    "name": "Accton",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "2492",
@@ -549,13 +537,11 @@
   {
    "company_id": "6209",
    "name": "GESO",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "8070",
