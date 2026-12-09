@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-08T17:30:50+09:00",
+ "updated_at": "2026-12-09T16:52:29+09:00",
  "companies": 186,
- "with_data": 152,
- "rows_fetched": 63185,
- "rows_stored": 129434,
+ "with_data": 153,
+ "rows_fetched": 63229,
+ "rows_stored": 132091,
  "failures": []
 }
