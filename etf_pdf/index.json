@@ -1,152 +1,152 @@
 {
- "updated_at": "2026-12-08T18:10:27+09:00",
+ "updated_at": "2026-12-09T15:45:22+09:00",
  "etfs": [
   {
    "code": "0243M0",
    "name": "DS AI반도체액티브",
    "label": "DS AI반도체액티브",
-   "days": 41,
-   "last": "2026-12-08"
+   "days": 42,
+   "last": "2026-12-09"
   },
   {
    "code": "0163Y0",
    "name": "KoAct 코스닥액티브",
    "label": "KoAct 코스닥액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "0162Y0",
    "name": "TIME 코스닥액티브",
    "label": "TIME 코스닥액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "0204S0",
    "name": "TIGER 코스닥액티브",
    "label": "TIGER 코스닥액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "0220B0",
    "name": "DS 코스닥액티브",
    "label": "DS 코스닥액티브",
-   "days": 106,
-   "last": "2026-12-08"
+   "days": 107,
+   "last": "2026-12-09"
   },
   {
    "code": "422420",
    "name": "RISE 2차전지액티브",
    "label": "RISE 2차전지액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "471780",
    "name": "TIGER 코리아테크액티브",
    "label": "TIGER 코리아테크액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "0191B0",
    "name": "MIDAS 코스닥액티브",
    "label": "MIDAS 코스닥액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "476260",
    "name": "HANARO 반도체핵심공정주도주",
    "label": "HANARO 반도체핵심공정주도주",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "0239Z0",
    "name": "PLUS AI반도체소부장액티브",
    "label": "PLUS AI반도체소부장액티브",
-   "days": 61,
-   "last": "2026-12-08"
+   "days": 62,
+   "last": "2026-12-09"
   },
   {
    "code": "457990",
    "name": "PLUS 태양광&ESS",
    "label": "PLUS 태양광&ESS",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "462900",
    "name": "KoAct 바이오헬스케어액티브",
    "label": "KoAct 바이오헬스케어액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "385510",
    "name": "KODEX 신재생에너지액티브",
    "label": "KODEX 신재생에너지액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "463050",
    "name": "TIME K바이오액티브",
    "label": "TIME K바이오액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "388420",
    "name": "RISE 비메모리반도체액티브",
    "label": "RISE 비메모리반도체액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "495060",
    "name": "TIME 코리아밸류업액티브",
    "label": "TIME 코리아밸류업액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "445290",
    "name": "KODEX 로봇액티브",
    "label": "KODEX 로봇액티브",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "469070",
    "name": "RISE AI&로봇",
    "label": "RISE AI&로봇",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "0148J0",
    "name": "TIGER 코리아휴머노이드로봇산업",
    "label": "TIGER 코리아휴머노이드로봇산업",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "228790",
    "name": "TIGER 화장품",
    "label": "TIGER 화장품",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   },
   {
    "code": "438900",
    "name": "HANARO Fn K-푸드",
    "label": "HANARO Fn K-푸드",
-   "days": 115,
-   "last": "2026-12-08"
+   "days": 116,
+   "last": "2026-12-09"
   }
  ]
 }
