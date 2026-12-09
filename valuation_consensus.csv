@@ -85862,7 +85862,7 @@ snapshot_date,company_id,freq,period,is_estimate,eps,net_income_100m,ctrl_net_in
 2026-12-09,098120,annual,2023,0,890,74,74,https://m.stock.naver.com/api/stock/098120/finance/annual
 2026-12-09,098120,annual,2024,0,1285,107,107,https://m.stock.naver.com/api/stock/098120/finance/annual
 2026-12-09,098120,annual,2025,0,2031,170,169,https://m.stock.naver.com/api/stock/098120/finance/annual
-2026-12-09,098120,annual,2026,1,,,,https://m.stock.naver.com/api/stock/098120/finance/annual
+2026-12-09,098120,annual,2026,1,3825,320,,https://m.stock.naver.com/api/stock/098120/finance/annual
 2026-12-09,098120,quarter,2025-Q3,0,479,40,40,https://m.stock.naver.com/api/stock/098120/finance/quarter
 2026-12-09,098120,quarter,2025-Q4,0,760,64,63,https://m.stock.naver.com/api/stock/098120/finance/quarter
 2026-12-09,098120,quarter,2026-Q1,0,653,54,54,https://m.stock.naver.com/api/stock/098120/finance/quarter
@@ -85992,7 +85992,7 @@ snapshot_date,company_id,freq,period,is_estimate,eps,net_income_100m,ctrl_net_in
 2026-12-09,121600,annual,2023,0,1371,168,168,https://m.stock.naver.com/api/stock/121600/finance/annual
 2026-12-09,121600,annual,2024,0,-151,-19,-19,https://m.stock.naver.com/api/stock/121600/finance/annual
 2026-12-09,121600,annual,2025,0,134,16,16,https://m.stock.naver.com/api/stock/121600/finance/annual
-2026-12-09,121600,annual,2026,1,1553,191,,https://m.stock.naver.com/api/stock/121600/finance/annual
+2026-12-09,121600,annual,2026,1,1390,171,,https://m.stock.naver.com/api/stock/121600/finance/annual
 2026-12-09,121600,quarter,2025-Q3,0,132,16,16,https://m.stock.naver.com/api/stock/121600/finance/quarter
 2026-12-09,121600,quarter,2025-Q4,0,99,12,12,https://m.stock.naver.com/api/stock/121600/finance/quarter
 2026-12-09,121600,quarter,2026-Q1,0,532,65,65,https://m.stock.naver.com/api/stock/121600/finance/quarter
@@ -86488,7 +86488,7 @@ snapshot_date,company_id,freq,period,is_estimate,eps,net_income_100m,ctrl_net_in
 2026-12-09,267260,quarter,2026-Q1,0,5772,2077,2081,https://m.stock.naver.com/api/stock/267260/finance/quarter
 2026-12-09,267260,quarter,2026-Q2,0,5732,2061,2066,https://m.stock.naver.com/api/stock/267260/finance/quarter
 2026-12-09,267260,quarter,2026-Q3,0,5084,1842,1833,https://m.stock.naver.com/api/stock/267260/finance/quarter
-2026-12-09,267260,quarter,2026-Q4,1,7056,2724,,https://m.stock.naver.com/api/stock/267260/finance/quarter
+2026-12-09,267260,quarter,2026-Q4,1,7056,2673,,https://m.stock.naver.com/api/stock/267260/finance/quarter
 2026-12-09,267270,annual,2023,0,7077,1275,1394,https://m.stock.naver.com/api/stock/267270/finance/annual
 2026-12-09,267270,annual,2024,0,5277,860,1000,https://m.stock.naver.com/api/stock/267270/finance/annual
 2026-12-09,267270,annual,2025,0,5613,870,994,https://m.stock.naver.com/api/stock/267270/finance/annual
@@ -86548,7 +86548,7 @@ snapshot_date,company_id,freq,period,is_estimate,eps,net_income_100m,ctrl_net_in
 2026-12-09,298040,quarter,2026-Q1,0,9358,913,873,https://m.stock.naver.com/api/stock/298040/finance/quarter
 2026-12-09,298040,quarter,2026-Q2,0,18509,1717,1726,https://m.stock.naver.com/api/stock/298040/finance/quarter
 2026-12-09,298040,quarter,2026-Q3,0,23551,2263,2196,https://m.stock.naver.com/api/stock/298040/finance/quarter
-2026-12-09,298040,quarter,2026-Q4,1,30468,3138,,https://m.stock.naver.com/api/stock/298040/finance/quarter
+2026-12-09,298040,quarter,2026-Q4,1,30468,3330,,https://m.stock.naver.com/api/stock/298040/finance/quarter
 2026-12-09,299030,annual,2023,0,-487,-38,-38,https://m.stock.naver.com/api/stock/299030/finance/annual
 2026-12-09,299030,annual,2024,0,-1916,-155,-155,https://m.stock.naver.com/api/stock/299030/finance/annual
 2026-12-09,299030,annual,2025,0,-726,-58,-58,https://m.stock.naver.com/api/stock/299030/finance/annual
@@ -86672,7 +86672,7 @@ snapshot_date,company_id,freq,period,is_estimate,eps,net_income_100m,ctrl_net_in
 2026-12-09,373220,annual,2023,0,5287,16380,12372,https://m.stock.naver.com/api/stock/373220/finance/annual
 2026-12-09,373220,annual,2024,0,-4354,3386,-10187,https://m.stock.naver.com/api/stock/373220/finance/annual
 2026-12-09,373220,annual,2025,0,-4585,808,-10728,https://m.stock.naver.com/api/stock/373220/finance/annual
-2026-12-09,373220,annual,2026,1,-4719,-8833,,https://m.stock.naver.com/api/stock/373220/finance/annual
+2026-12-09,373220,annual,2026,1,-4935,-8840,,https://m.stock.naver.com/api/stock/373220/finance/annual
 2026-12-09,373220,quarter,2025-Q3,0,1056,5361,2472,https://m.stock.naver.com/api/stock/373220/finance/quarter
 2026-12-09,373220,quarter,2025-Q4,0,-3747,-7725,-8768,https://m.stock.naver.com/api/stock/373220/finance/quarter
 2026-12-09,373220,quarter,2026-Q1,0,-2889,-9440,-6760,https://m.stock.naver.com/api/stock/373220/finance/quarter
