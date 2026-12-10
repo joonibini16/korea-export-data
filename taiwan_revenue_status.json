@@ -1,29 +1,21 @@
 {
- "updated_at": "2026-12-10T09:52:10+0900",
+ "updated_at": "2026-12-11T00:59:36+0900",
  "range": [
   "2015.01",
   "2026.11"
  ],
  "months_fetched_this_run": 3,
  "backfill_pending": {},
- "failures": [
-  {
-   "month": "2026.11",
-   "market": "sii+otc",
-   "error": "NOT_IN_TABLE 1503,1519,2330,2454,5439,5469,5498"
-  }
- ],
+ "failures": [],
  "coverage": [
   {
    "company_id": "2330",
    "name": "TSMC",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "2303",
@@ -37,13 +29,11 @@
   {
    "company_id": "2454",
    "name": "MediaTek",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "2408",
@@ -174,24 +164,20 @@
   {
    "company_id": "1519",
    "name": "Fortune Electric",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "1503",
    "name": "Shihlin Electric",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "1513",
@@ -329,24 +315,20 @@
   {
    "company_id": "5469",
    "name": "GBM (HannStar Board)",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "5439",
    "name": "First Hi-Tec Enterprise",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "3715",
@@ -432,13 +414,11 @@
   {
    "company_id": "5498",
    "name": "Keyware",
-   "months": 142,
+   "months": 143,
    "expected": 143,
    "first": "2015.01",
-   "last": "2026.10",
-   "missing": [
-    "2026.11"
-   ]
+   "last": "2026.11",
+   "missing": []
   },
   {
    "company_id": "3167",
