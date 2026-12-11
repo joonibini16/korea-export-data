@@ -11,8 +11,8 @@
       "name": "SSD"
     }
   ],
-  "built_at": "2026-11-11T19:46:29.494657+00:00",
-  "fingerprint": "e8639c9fee634cc08739bf096011bfb6986c9ab686c14bd1d2cb915a66ad8f3c",
+  "built_at": "2026-12-11T06:02:11.474426+00:00",
+  "fingerprint": "ffcf76d990bc435b82d5eb221e9fffc0f3a7544f7033b6506c1327ac178d4871",
   "monthly": [
     {
       "month": "2020.01",
@@ -996,6 +996,18 @@
       "yoy_pct": 24.46395016602745,
       "mom_pct": 19.47567393936398,
       "ma3_kg": 40610.333333333336,
+      "status": "observed"
+    },
+    {
+      "month": "2026.11",
+      "hs_code": "8473304060",
+      "name": "메모리모듈(DRAM)",
+      "country_code": "VN",
+      "direction": "export",
+      "weight_kg": 45255,
+      "yoy_pct": 39.045073278643194,
+      "mom_pct": -6.407048166608065,
+      "ma3_kg": 44693.0,
       "status": "observed"
     },
     {
@@ -1983,6 +1995,18 @@
       "status": "observed"
     },
     {
+      "month": "2026.11",
+      "hs_code": "8473304060",
+      "name": "메모리모듈(DRAM)",
+      "country_code": "VN",
+      "direction": "import",
+      "weight_kg": 119534,
+      "yoy_pct": 47.50546046867481,
+      "mom_pct": 7.077656248600328,
+      "ma3_kg": 111355.66666666667,
+      "status": "observed"
+    },
+    {
       "month": "2020.01",
       "hs_code": "8523511000",
       "name": "SSD",
@@ -2964,6 +2988,18 @@
       "yoy_pct": -46.47824136384029,
       "mom_pct": 138.36163836163834,
       "ma3_kg": 2102.3333333333335,
+      "status": "observed"
+    },
+    {
+      "month": "2026.11",
+      "hs_code": "8523511000",
+      "name": "SSD",
+      "country_code": "VN",
+      "direction": "export",
+      "weight_kg": 7180,
+      "yoy_pct": 63.107678328032705,
+      "mom_pct": 200.92204526404026,
+      "ma3_kg": 3522.3333333333335,
       "status": "observed"
     },
     {
@@ -3949,6 +3985,18 @@
       "mom_pct": 18.45917784755924,
       "ma3_kg": 63648.333333333336,
       "status": "observed"
+    },
+    {
+      "month": "2026.11",
+      "hs_code": "8523511000",
+      "name": "SSD",
+      "country_code": "VN",
+      "direction": "import",
+      "weight_kg": 72325,
+      "yoy_pct": 128.94903450459006,
+      "mom_pct": 8.933036117721471,
+      "ma3_kg": 64922.333333333336,
+      "status": "observed"
     }
   ],
   "quarterly": [
@@ -4337,10 +4385,10 @@
       "country_code": "VN",
       "direction": "export",
       "weight_kg": null,
-      "partial_weight_kg": 48353,
+      "partial_weight_kg": 93608,
       "yoy_pct": null,
       "qoq_pct": null,
-      "observed_months": 1,
+      "observed_months": 2,
       "expected_months": 3,
       "status": "partial"
     },
@@ -4729,10 +4777,10 @@
       "country_code": "VN",
       "direction": "import",
       "weight_kg": null,
-      "partial_weight_kg": 111633,
+      "partial_weight_kg": 231167,
       "yoy_pct": null,
       "qoq_pct": null,
-      "observed_months": 1,
+      "observed_months": 2,
       "expected_months": 3,
       "status": "partial"
     },
@@ -5121,10 +5169,10 @@
       "country_code": "VN",
       "direction": "export",
       "weight_kg": null,
-      "partial_weight_kg": 2386,
+      "partial_weight_kg": 9566,
       "yoy_pct": null,
       "qoq_pct": null,
-      "observed_months": 1,
+      "observed_months": 2,
       "expected_months": 3,
       "status": "partial"
     },
@@ -5513,10 +5561,10 @@
       "country_code": "VN",
       "direction": "import",
       "weight_kg": null,
-      "partial_weight_kg": 66394,
+      "partial_weight_kg": 138719,
       "yoy_pct": null,
       "qoq_pct": null,
-      "observed_months": 1,
+      "observed_months": 2,
       "expected_months": 3,
       "status": "partial"
     }
@@ -5527,9 +5575,9 @@
       "name": "메모리모듈(DRAM)",
       "direction": "export",
       "first_month": "2020.01",
-      "last_month": "2026.10",
-      "expected": 82,
-      "observed": 82,
+      "last_month": "2026.11",
+      "expected": 83,
+      "observed": 83,
       "missing": []
     },
     {
@@ -5537,9 +5585,9 @@
       "name": "메모리모듈(DRAM)",
       "direction": "import",
       "first_month": "2020.01",
-      "last_month": "2026.10",
-      "expected": 82,
-      "observed": 82,
+      "last_month": "2026.11",
+      "expected": 83,
+      "observed": 83,
       "missing": []
     },
     {
@@ -5547,9 +5595,9 @@
       "name": "SSD",
       "direction": "export",
       "first_month": "2020.01",
-      "last_month": "2026.10",
-      "expected": 82,
-      "observed": 82,
+      "last_month": "2026.11",
+      "expected": 83,
+      "observed": 83,
       "missing": []
     },
     {
@@ -5557,9 +5605,9 @@
       "name": "SSD",
       "direction": "import",
       "first_month": "2020.01",
-      "last_month": "2026.10",
-      "expected": 82,
-      "observed": 82,
+      "last_month": "2026.11",
+      "expected": 83,
+      "observed": 83,
       "missing": []
     }
   ],
