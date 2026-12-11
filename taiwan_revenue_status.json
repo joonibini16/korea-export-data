@@ -1,18 +1,12 @@
 {
- "updated_at": "2026-12-11T12:22:22+0900",
+ "updated_at": "2026-12-12T02:09:45+0900",
  "range": [
   "2015.01",
   "2026.11"
  ],
  "months_fetched_this_run": 3,
  "backfill_pending": {},
- "failures": [
-  {
-   "month": "2026.10",
-   "market": "sii+otc",
-   "error": "NOT_IN_TABLE 6274,8358"
-  }
- ],
+ "failures": [],
  "coverage": [
   {
    "company_id": "2330",
