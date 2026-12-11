@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:37:36+00:00",
+  "updated": "2026-12-11T20:18:53+00:00",
   "targets": 25,
   "bonds": {
     "CORZ": {
@@ -89,13 +89,8 @@
     },
     "INTC": {
       "name": "인텔",
-      "state": "collected",
-      "matches": 1,
-      "cusip": "458140BH2",
-      "coupon": 2.45,
-      "maturity": "2029-11-15",
-      "n": 1229,
-      "latest": "2026-12-10"
+      "state": "error",
+      "matches": 1
     },
     "AMD": {
       "name": "AMD",
@@ -213,6 +208,8 @@
       "matches": 0
     }
   },
-  "errors": [],
+  "errors": [
+    "INTC: The read operation timed out "
+  ],
   "rows": 7281
 }
