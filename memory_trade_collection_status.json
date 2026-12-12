@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-11T06:02:07.433749+00:00",
+  "checked_at": "2026-12-12T05:59:58.457140+00:00",
   "end_month": "202611",
   "expected": 166,
   "rows": 166,
-  "received": 22,
+  "received": 6,
   "missing": [],
   "failures": [],
   "source": "https://www.data.go.kr/data/15100475/openapi.do",
