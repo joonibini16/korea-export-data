@@ -1,5 +1,5 @@
 {
- "run": "2026-12-12T15:00:15+09:00",
+ "run": "2026-12-12T15:38:58+09:00",
  "steps": [
   {
    "step": "loader",
@@ -9,85 +9,44 @@
    "step": "login",
    "id_len": 6,
    "status": 200,
-   "code": null,
-   "msg": "<!DOCTYPE HTML>\r\n<html>\r\n<head>\r\n  <meta http-equiv=\"Content-Type\" content=\"text"
-  },
-  {
-   "step": "day",
-   "day": "2026-12-11",
-   "error": "200 '<!DOCTYPE HTML>\\r\\n<html>\\r\\n<head>\\r\\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\\r\\n  <title>í\\x95\\x9cêµ\\xadê±°ë\\x9e\\x98ì\\x86\\x8c</title>\\r\\n  <style>\\r\\n    *{font-fa"
+   "code": "CD001",
+   "msg": "정상"
   },
   {
    "step": "days",
-   "fetched": 0,
+   "fetched": 2,
    "total": 291,
    "latest": "2026-12-11"
   },
   {
-   "step": "inv_day",
-   "investor": "I",
-   "day": "2026-12-11",
-   "error": "200 '<!DOCTYPE HTML>\\r\\n<html>\\r\\n<head>\\r\\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\\r\\n  <title>í\\x95\\x9cêµ\\xadê±°ë\\x9e\\x98ì\\x86\\x8c</title>\\r\\n  <style>\\r\\n    *{font-fa"
-  },
-  {
    "step": "inv_days",
    "investor": "I",
-   "fetched": 0
-  },
-  {
-   "step": "inv_day",
-   "investor": "T",
-   "day": "2026-12-11",
-   "error": "200 '<!DOCTYPE HTML>\\r\\n<html>\\r\\n<head>\\r\\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\\r\\n  <title>í\\x95\\x9cêµ\\xadê±°ë\\x9e\\x98ì\\x86\\x8c</title>\\r\\n  <style>\\r\\n    *{font-fa"
+   "fetched": 2
   },
   {
    "step": "inv_days",
    "investor": "T",
-   "fetched": 0
-  },
-  {
-   "step": "inv_day",
-   "investor": "P",
-   "day": "2026-12-11",
-   "error": "200 '<!DOCTYPE HTML>\\r\\n<html>\\r\\n<head>\\r\\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\\r\\n  <title>í\\x95\\x9cêµ\\xadê±°ë\\x9e\\x98ì\\x86\\x8c</title>\\r\\n  <style>\\r\\n    *{font-fa"
+   "fetched": 2
   },
   {
    "step": "inv_days",
    "investor": "P",
-   "fetched": 0
-  },
-  {
-   "step": "inv_day",
-   "investor": "N",
-   "day": "2026-12-11",
-   "error": "200 '<!DOCTYPE HTML>\\r\\n<html>\\r\\n<head>\\r\\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\\r\\n  <title>í\\x95\\x9cêµ\\xadê±°ë\\x9e\\x98ì\\x86\\x8c</title>\\r\\n  <style>\\r\\n    *{font-fa"
+   "fetched": 2
   },
   {
    "step": "inv_days",
    "investor": "N",
-   "fetched": 0
-  },
-  {
-   "step": "inv_day",
-   "investor": "B",
-   "day": "2026-12-11",
-   "error": "200 '<!DOCTYPE HTML>\\r\\n<html>\\r\\n<head>\\r\\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\\r\\n  <title>í\\x95\\x9cêµ\\xadê±°ë\\x9e\\x98ì\\x86\\x8c</title>\\r\\n  <style>\\r\\n    *{font-fa"
+   "fetched": 2
   },
   {
    "step": "inv_days",
    "investor": "B",
-   "fetched": 0
-  },
-  {
-   "step": "inv_day",
-   "investor": "O",
-   "day": "2026-12-11",
-   "error": "200 '<!DOCTYPE HTML>\\r\\n<html>\\r\\n<head>\\r\\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\\r\\n  <title>í\\x95\\x9cêµ\\xadê±°ë\\x9e\\x98ì\\x86\\x8c</title>\\r\\n  <style>\\r\\n    *{font-fa"
+   "fetched": 2
   },
   {
    "step": "inv_days",
    "investor": "O",
-   "fetched": 0
+   "fetched": 2
   },
   {
    "step": "build",
