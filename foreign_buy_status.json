@@ -1,5 +1,5 @@
 {
- "run": "2026-12-12T15:38:58+09:00",
+ "run": "2026-12-14T15:55:23+09:00",
  "steps": [
   {
    "step": "loader",
@@ -15,8 +15,8 @@
   {
    "step": "days",
    "fetched": 2,
-   "total": 291,
-   "latest": "2026-12-11"
+   "total": 292,
+   "latest": "2026-12-14"
   },
   {
    "step": "inv_days",
@@ -52,49 +52,49 @@
    "step": "build",
    "investor": "F",
    "days": 62,
-   "series": 2196
+   "series": 2194
   },
   {
    "step": "build",
    "investor": "I",
    "days": 62,
-   "series": 2185
+   "series": 2183
   },
   {
    "step": "build",
    "investor": "T",
    "days": 62,
-   "series": 1548
+   "series": 1524
   },
   {
    "step": "build",
    "investor": "P",
    "days": 62,
-   "series": 1609
+   "series": 1566
   },
   {
    "step": "build",
    "investor": "B",
    "days": 62,
-   "series": 2182
+   "series": 2180
   },
   {
    "step": "build",
    "investor": "O",
    "days": 62,
-   "series": 2145
+   "series": 2144
   },
   {
    "step": "build",
    "investor": "N",
    "days": 62,
-   "series": 1007
+   "series": 1010
   },
   {
    "step": "build",
    "investor": "C",
    "days": 62,
-   "series": 1757
+   "series": 1744
   }
  ],
  "ok": true
