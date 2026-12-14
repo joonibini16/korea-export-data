@@ -1,5 +1,5 @@
 {
- "run": "2026-12-14T16:25:49+09:00",
+ "run": "2026-12-14T18:10:44+09:00",
  "steps": [
   {
    "step": "loader",
@@ -70,7 +70,7 @@
    "step": "build",
    "investor": "P",
    "days": 62,
-   "series": 1566
+   "series": 1567
   },
   {
    "step": "build",
