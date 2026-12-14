@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-15",
   "method": "수치·가이던스는 회사 공식 IR 자료(보도자료·실적 발표문·SEC/거래소 공시)만 사용합니다. 컨콜 경영진 코멘트·Q&A 요약은 공식 녹취록·준비 발언을 우선하고, 없으면 무료 공개 녹취록(Motley Fool 등)을 근거로 하되 '비공식 녹취록 기반'으로 출처를 표시합니다. 투자 해석은 관전점·'분석:'으로 구분합니다. 반도체 장비 업종은 주요 공정·검사·테스트·패키징 기업을 추적하며 원문 미검증 기업은 분석 대기로 표시합니다.",
   "authoring_guide": {
     "summary": "새 events 항목에는 summary 필드를 반드시 작성한다(화면 맨 위 '핵심 결론'에 표시). 형식: {basis: '공식 보도자료 기준(필요 시 미감사)', items: [{label:'매출', text:'…', sub:'가이던스 대비 상회/하회/부합만'}, {label:'연간 가이던스', text:'A → B 상향'}](2~4개), cautions: [유의·부정 사항 1~3개], take: '1~2문장 투자 해석(한국 관련 업종 시사점 포함)'}. 예시는 SMCI 'FY27 Q1'.",
@@ -29464,16 +29464,129 @@
         "note": "실적은 Broadcom 공식 FY26 Q4 보도자료(SEC 8-K Ex.99.1). 이익률은 보도자료 비GAAP 금액을 매출로 나눠 계산. '시장 예상'은 회사 자료가 아닌 Yahoo 컨센서스(발표 전 12/9 스냅샷, 저장소 global_consensus_history.json).",
         "consensus_sources": []
       }
+    },
+    {
+      "ticker": "ORCL",
+      "period": "FY27 Q2",
+      "date": "2026-12-14",
+      "evidence": "공식 IR 실적발표",
+      "direction": "개선",
+      "headline": "매출 $22.1bn(+38% YoY)로 가이던스 약 $1bn 상회, OCI +146% YoY·Q3 매출 성장 가속 가이던스 — 단 분기 FCF −$24.4bn·RPO $638bn으로 QoQ 감소",
+      "estimate_signal": "Q3 가이던스 중간값(매출 약 $23.7bn, 비GAAP EPS $2.07)이 컨센서스를 +1.5%·+2.4% 상회 → 단기 매출·EPS 추정 소폭 상향 압력. FY27 연간(매출 $90bn+, EPS $8.10+)은 컨센서스와 부합해 연간 추정 변화는 제한적. 현금흐름·자금조달 추정은 악화 방향",
+      "call_coverage": "공식 보도자료 기준(PR Newswire 배포 원문) · 컨퍼런스콜(16:00 CT, 한국시간 12/15 07:00) 진행 전 · 공식 Q&A 녹취록 미확인",
+      "summary": {
+        "basis": "공식 보도자료 기준(12/14 16:05 ET 발표, 미감사)",
+        "items": [
+          {
+            "label": "매출",
+            "text": "$22.1bn, +38% YoY, +14.5% QoQ",
+            "sub": "Q2 가이던스(+30~34% YoY, 중간값 약 $21.2bn) 상회 — 회사 표현 '약 $1bn 초과'",
+            "cons": "실적 $22.1bn vs $21.32bn → +3.7% 상회 (Yahoo 컨센서스, 발표 전 12/12 스냅샷)"
+          },
+          {
+            "label": "클라우드 인프라(OCI)",
+            "text": "$10.0bn, +146% YoY, +35% QoQ · 전체 클라우드 $14.3bn +80% YoY",
+            "sub": "클라우드 가이던스(+65~71% YoY, USD) 상회"
+          },
+          {
+            "label": "비GAAP EPS",
+            "text": "$2.04 (GAAP $1.58)",
+            "sub": "가이던스 $1.85~1.93(USD) 상회",
+            "cons": "EPS $2.04 vs $1.89 → +8.0% 상회 (Yahoo 컨센서스, 발표 전 12/12 스냅샷)"
+          },
+          {
+            "label": "Q3 가이던스",
+            "text": "매출 +36~40% YoY(USD, 약 $23.4~24.1bn), 비GAAP EPS $2.03~2.11(USD) · FY27 매출 $90bn 이상·EPS $8.10 이상 유지",
+            "cons": "Q3 매출 약 $23.7bn vs $23.36bn → +1.5% 상회, EPS $2.07 vs $2.02 → +2.4% 상회 · FY27 매출 $90bn vs $90.46bn → 부합(−0.5%), EPS $8.10 vs $8.15 → 부합(−0.6%) (Yahoo 컨센서스, 발표 전 12/12 스냅샷)"
+          }
+        ],
+        "cautions": [
+          "분기 잉여현금흐름 −$24.4bn(가속된 설비투자), 상반기 설비투자 $59.3bn(전년 $20.5bn의 약 2.9배). 하반기 FCF도 약 −$5bn 전망, FCF 흑자 전환은 FY28 하반기 목표",
+          "RPO $638bn으로 +$115bn YoY지만 Q1 $664bn 대비 −$26bn(−3.9% QoQ) 감소 — 신규 수주보다 매출 인식·계약 변동이 컸을 가능성",
+          "자금조달 의존: Q2에 주식 약 $10bn(8,620만 주, $116) + 회사채 $10bn 조달, 희석 주식 수 3,092m(+5.8% YoY)"
+        ],
+        "take": "분석: OCI 매출이 분기 $10bn을 넘고 Q3 성장률 가이던스가 Q2보다 높아져 AI 데이터센터 매출화는 예상보다 빠르다. FY27 설비투자 $90~95bn 재확인은 HBM(SK하이닉스·삼성전자)과 전력기기(HD현대일렉트릭·LS일렉트릭·효성중공업) 수요에 우호적이지만, 주식·채권 발행으로 메우는 구조라 하이퍼스케일러 신용·자금조달 리스크 지표로 계속 봐야 한다."
+      },
+      "changes": [
+        {
+          "title": "매출 성장 궤적",
+          "direction": "개선",
+          "before": "Q1 FY27 발표에서 Q2 매출 +30~34% YoY(USD), 클라우드 +65~71% YoY(USD) 가이던스. Q1 실제 매출 $19.3bn(+30% YoY), OCI $7.4bn(+121% YoY).",
+          "now": "Q2 매출 $22.1bn(+38% YoY), 클라우드 $14.3bn(+80% YoY), OCI $10.0bn(+146% YoY). Q3 매출 가이던스 +36~40% YoY(USD), 고정환율 +38~42%.",
+          "meaning": "분석: 매출 성장률이 Q1 30% → Q2 38%로 가속하고 Q3도 비슷한 수준을 제시. 대규모 GPU 클러스터가 매출로 전환되는 속도가 빨라졌다는 신호."
+        },
+        {
+          "title": "현금흐름·설비투자",
+          "direction": "악화",
+          "before": "Q1 FY27 FCF 약 −$5bn, 설비투자 프로그램 재원으로 최대 $20bn 규모 ATM(시장가 주식 매각) 프로그램 언급.",
+          "now": "Q2 FCF −$24.4bn, 상반기 설비투자 $59.3bn. FY27 설비투자 $90~95bn 재확인(순현금 지출 약 $70bn), 하반기 FCF 약 −$5bn 전망, FY28 하반기 FCF 흑자, FY29 FCF $30bn 이상 목표.",
+          "meaning": "분석: 투자 정점이 상반기에 몰렸고 하반기 현금 소진은 줄어든다는 회사 설명. FY29 FCF 목표 신뢰도가 주가의 핵심 변수."
+        },
+        {
+          "title": "수주잔고(RPO)",
+          "direction": "관찰",
+          "before": "Q1 RPO $664bn(+$209bn YoY).",
+          "now": "Q2 RPO $638bn(+$115bn YoY), 직전 분기 대비 −$26bn.",
+          "meaning": "분석: 매출 인식 증가분(약 $22bn)을 넘어선 감소라 신규 계약 둔화 또는 계약 조정 여부를 컨콜에서 확인해야 한다."
+        },
+        {
+          "title": "중장기 목표",
+          "direction": "관찰",
+          "before": "Q1 발표: FY27 매출 $90bn 이상, 비GAAP EPS $8.10.",
+          "now": "FY27 매출 $90bn 이상, EPS $8.10 이상 유지. FY30 매출 $225bn 이상 목표 제시.",
+          "meaning": "분석: 연간 수치는 유지(상향 아님). 장기 목표 제시는 투자 회수 경로를 강조하려는 의도."
+        }
+      ],
+      "facts": "FY27 Q2(11/30 종료) 총매출 $22.1bn(+38% YoY, Q2 FY26 $16,058m). 클라우드(IaaS+SaaS) $14.3bn(+80% YoY): IaaS(OCI) $10.0bn(+146% YoY), SaaS $4.3bn(+10% YoY). 소프트웨어 $5.6bn(−4% YoY), 하드웨어 $0.7bn(−7% YoY), 서비스 $1.4bn(−2% YoY). GAAP 영업이익 $7.4bn(+57% YoY), 비GAAP 영업이익 $9.3bn(+39% YoY). GAAP 순이익 $4,958m, 비GAAP 순이익 $6,393m, GAAP EPS $1.58, 비GAAP EPS $2.04, 희석 주식 수 3,092m(전년 2,922m). 분기 영업현금흐름 $6.4bn(+210% YoY), FCF −$24.4bn. 상반기 설비투자 $59,324m(전년 $20,535m). RPO $638bn(+$115bn YoY). Q2 중 주식 8,620만 주를 주당 $116.00에 발행해 약 $10bn, 선순위 회사채 $10bn 조달.",
+      "guidance": "FY27 Q3: 총매출 +38~42% YoY(고정환율)·+36~40%(USD), 비GAAP EPS $2.07~2.15(고정환율)·$2.03~2.11(USD). FY27: 매출 $90bn 이상, 비GAAP EPS $8.10 이상, 설비투자 $90~95bn 재확인(순현금 지출 약 $70bn), 하반기 FCF 약 −$5bn. FY28 하반기 FCF 흑자, FY29 FCF $30bn 이상, FY30 매출 $225bn 이상. 분기 배당 $0.50(기준일 2027-01-08, 지급 2027-01-25).",
+      "tone": "보도자료 제목이 '가이던스를 거의 $1bn 상회한 강한 Q2'로 자신감 있는 표현. 컨콜 경영진 발언·Q&A 톤은 녹취록 미확인으로 평가하지 않음.",
+      "interpretation": "분석: 매출·EPS·OCI 모두 가이던스와 컨센서스를 넘었고 Q3 가이던스도 컨센서스 위다. 이번 분기 핵심은 '성장 가속'과 '현금 소진 정점'이 동시에 확인됐다는 점이며, RPO의 QoQ 감소는 수주 모멘텀 둔화 우려로 해석될 수 있다. 한국 관점에서는 OCI 증설에 연동된 HBM·서버 메모리, 변압기·배전 등 전력기기 수요의 연장 신호이나, 오라클의 차입·증자 의존은 AI 인프라 투자 사이클의 신용 리스크 지표로 함께 추적해야 한다.",
+      "watch": "분석: 컨콜에서 RPO 감소 원인(계약 조정·특정 고객), FY27 설비투자 분기 배분, OpenAI 등 대형 계약 진척, 추가 주식·채권 발행 계획, Q3 OCI 성장률 정량 언급. 12/17 마이크론 실적과 함께 AI 메모리 수요 확인.",
+      "source": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+      "prior_source": "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/",
+      "call_source": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+      "call_source_label": "Oracle FY27 Q2 공식 보도자료(PR Newswire)",
+      "call_topics": [
+        {
+          "topic": "클라우드 인프라",
+          "source_part": "공식 보도자료",
+          "points": [
+            "OCI 매출 $10.0bn(+146% YoY), 클라우드 전체 $14.3bn(+80% YoY)."
+          ],
+          "implication": "분석: AI 학습·추론 용량이 매출로 빠르게 전환."
+        },
+        {
+          "topic": "설비투자·현금",
+          "source_part": "공식 보도자료",
+          "points": [
+            "분기 FCF −$24.4bn, FY27 설비투자 $90~95bn 재확인, 하반기 FCF 약 −$5bn."
+          ],
+          "implication": "분석: 현금 소진 정점 통과 여부가 관건."
+        },
+        {
+          "topic": "자금조달",
+          "source_part": "공식 보도자료",
+          "points": [
+            "Q2에 주식 약 $10bn·회사채 $10bn 발행."
+          ],
+          "implication": "분석: 주주 희석과 신용 스프레드 부담."
+        },
+        {
+          "topic": "중장기 목표",
+          "source_part": "공식 보도자료",
+          "points": [
+            "FY29 FCF $30bn 이상, FY30 매출 $225bn 이상."
+          ],
+          "implication": "분석: 투자 회수 경로 제시로 투자자 설득 시도."
+        }
+      ],
+      "call_readthrough": {
+        "scope": "컨퍼런스콜(16:00 CT, 한국시간 12/15 07:00) 진행 전 · 녹취록 미공개. 다음 회차에 공식 자료로 보강합니다.",
+        "groups": []
+      }
     }
   ],
   "upcoming": [
-    {
-      "ticker": "ORCL",
-      "date": "2026-12-14",
-      "time": "장 마감 후 · 컨퍼런스콜 16:00 CT(한국시간 12/15 07:00)",
-      "event": "FY27 Q2 실적 발표",
-      "source": "https://www.prnewswire.com/news-releases/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-302958203.html"
-    },
     {
       "ticker": "MU",
       "date": "2026-12-17",
