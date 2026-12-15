@@ -4,7 +4,9 @@ on:
   workflow_dispatch:
 
   schedule:
-    - cron: '0 1 15 * *'
+    - cron: '0 1 15 * *'   # 15일 10:00 KST(관세청 확정치 공표일)
+    - cron: '0 7 15 * *'   # 15일 16:00 KST — 오전 예약이 GitHub에서 누락·지연될 때 대비
+    - cron: '0 1 16 * *'   # 16일 10:00 KST — 공표 지연 대비 재수집
 
 permissions:
   contents: write
