@@ -20,7 +20,7 @@
 <p class="muted">목록은 발표 대기 기업 중 실적 상회 가능성이 높은 순(통합 판단은 상회 확률, 다른 예측 방식은 예측 ÷ 당시 컨센서스 괴리가 큰 순)으로 정렬하고, 실적이 확인된 건은 그 아래 오차가 작은 순으로 둡니다. 실적 발표일은 네이버 데이터에서 해당 분기가 추정치(E)에서 실적으로 바뀐 첫 스냅샷 날짜로 봅니다. 실제 매출은 공시 수집 매출(연결)을 우선 쓰고, 없으면 네이버 실적을 씁니다.</p>
 <div class="table"><table><thead><tr><th>업체</th><th>분기</th><th>스냅샷</th><th>수집 월</th><th>예측</th><th>당시 컨센서스</th><th>예측 vs 컨센</th><th>실제 매출</th><th>예측 오차</th><th>컨센 오차</th><th>더 가까운 쪽</th><th>괴리 방향</th></tr></thead><tbody id="rows"></tbody></table></div></section>
 <section class="panel"><h2>업체별 누적 성적 <button type="button" class="xbtn" id="xBy" style="margin-left:8px;vertical-align:middle">엑셀 다운로드</button></h2><div class="table"><table><thead><tr><th>업체</th><th>확인 분기 수</th><th>예측 평균 오차</th><th>컨센 평균 오차</th><th>예측이 더 가까운 비율</th><th>괴리 방향 적중</th></tr></thead><tbody id="byCompany"></tbody></table></div></section>
-<section class="panel"><h2 id="tTitle">예측 경로</h2><div class="controls"><label>업체 · 분기<select id="pick"></select></label></div><div class="chart"><canvas id="path"></canvas></div><p class="muted">스냅샷마다 저장된 예측(네모)과 컨센서스(X)가 실적 발표 전까지 어떻게 움직였는지, 실제 매출(가로선)과 비교합니다.</p></section>
+<section class="panel"><h2 id="tTitle">예측 경로</h2><div class="controls"><label>업체 검색<input id="pq" type="search" placeholder="업체명 또는 6자리 코드" autocomplete="off"></label><label>업체 · 분기<select id="pick"></select></label><button type="button" class="xbtn" id="xPath">엑셀 다운로드</button></div><p id="pqCount" class="muted" role="status"></p><div class="chart"><canvas id="path"></canvas></div><p class="muted">스냅샷마다 저장된 예측(네모)과 컨센서스(X)가 실적 발표 전까지 어떻게 움직였는지, 실제 매출(가로선)과 비교합니다.</p></section>
 <section class="panel"><h2>기준</h2><p class="muted">예측 모형: 매출(t) = 기준 분기 매출 × (추정 분기 수출 ÷ 기준 분기 수출)^β (qoq-elasticity-v1). 스냅샷: 평일 매일 09:10 KST(종합 판단 포함), 그리고 지역 수출 수집(15·16·20일) 후 자동 저장. 모형이 바뀌면 model 열에 버전이 달라져 구분됩니다. 원자료: <a href="./forecast_log.csv">forecast_log.csv</a></p><p id="status" class="muted"></p></section>
 </main>
 <script>
@@ -77,7 +77,19 @@ el('fqCount').textContent=fq?`검색 "${el('fq').value.trim()}" · ${shown.lengt
  for(const [n,es] of [...byC].sort((a,b)=>b[1].length-a[1].length)){const tr=document.createElement('tr');td(tr,n);td(tr,es.length+'');td(tr,avg(es.map(e=>e.ef)).toFixed(1)+'%');td(tr,avg(es.map(e=>e.ec)).toFixed(1)+'%');
   td(tr,(es.filter(e=>e.closer==='예측').length/es.length*100).toFixed(0)+'%');const d=es.filter(e=>e.dir!=null);td(tr,d.length?d.filter(e=>e.dir).length+'/'+d.length:'—');el('byCompany').append(tr);}
  if(!byC.size){const tr=document.createElement('tr');td(tr,'아직 실적이 발표된 분기가 없습니다. 첫 결과는 3분기 실적 발표(10월 말~11월 중순) 이후 채워집니다.');el('byCompany').append(tr);}renderUniverse();}
-function renderPath(){const [id,period]=el('pick').value.split('|');const rows=log.filter(r=>r.company_id===id&&r.period===period).sort((a,b)=>a.snapshot_date.localeCompare(b.snapshot_date));if(!rows.length)return;
+let PK=[];
+function fillPick(){const q=el('pq').value.trim().toLocaleLowerCase(),cur=el('pick').value,L=PK.filter(x=>!q||x.name.toLocaleLowerCase().includes(q)||x.id.includes(q));
+ el('pick').replaceChildren();L.forEach(x=>opt(el('pick'),x.k,x.name+' · '+x.period));if(L.some(x=>x.k===cur))el('pick').value=cur;
+ el('pqCount').textContent=q?`검색 "${el('pq').value.trim()}" · ${new Set(L.map(x=>x.id)).size}개 업체 · ${L.length}개 업체·분기`+(L.length?'':' — 해당 업체 없음'):'';}
+// 엑셀: 선택 업체의 모든 분기 예측 경로(스냅샷별 예측·컨센·실제)
+async function xPath(){const v=el('pick').value;if(!v)return;const id=v.split('|')[0];try{await loadX();}catch(e){alert(e.message);return;}
+ const R=log.filter(r=>r.company_id===id).sort((a,b)=>a.period.localeCompare(b.period)||a.snapshot_date.localeCompare(b.snapshot_date)||(a.snapshot_time||'').localeCompare(b.snapshot_time||''));
+ const A=[['업체','종목코드','분기','스냅샷','예측 방식','수집 월','예측 (억원)','당시 컨센서스 (억원)','예측 vs 컨센 (%)','상회 확률 (%)','실제 매출 (억원)','예측 오차 (%)','실적 발표일']];
+ for(const r of R){const f=num(r.forecast_revenue_100m),c=num(r.consensus_revenue_100m),a=actual.get(r.company_id+'|'+r.period);
+  A.push([r.name,r.company_id,r.period,r.snapshot_date,r.model||'qoq-elasticity-v1',r.months_collected||'',f,c,f!=null&&c?+((f/c-1)*100).toFixed(2):null,num(r.prob_beat_pct),a!=null?Math.round(a):null,a&&f!=null?+((f/a-1)*100).toFixed(2):null,r.announce||'']);}
+ const ws=XLSX.utils.aoa_to_sheet(A);ws['!cols']=A[0].map((h,i)=>({wch:i===0?16:13}));const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'예측경로');
+ const d=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);XLSX.writeFile(wb,`매출예측_경로_${R[0]?.name||id}_${d}.xlsx`);}
+function renderPath(){if(!el('pick').value)return;const [id,period]=el('pick').value.split('|');const rows=log.filter(r=>r.company_id===id&&r.period===period).sort((a,b)=>a.snapshot_date.localeCompare(b.snapshot_date));if(!rows.length)return;
  const labels=rows.map(r=>r.snapshot_date),a=actual.get(id+'|'+period);el('tTitle').textContent=rows[0].name+' · '+period+' 예측 경로';
  charts.p?.destroy();charts.p=new Chart(el('path'),{type:'line',data:{labels,datasets:[{label:'수출 기반 예측',data:rows.map(r=>num(r.forecast_revenue_100m)),borderColor:'#d97835',pointStyle:'rect',pointRadius:6,pointBackgroundColor:'#fff'},{label:'컨센서스',data:rows.map(r=>num(r.consensus_revenue_100m)),borderColor:'#6b21a8',pointStyle:'crossRot',pointRadius:8},...(a?[{label:'실제 매출',data:labels.map(()=>a),borderColor:'#087f74',borderDash:[6,4],pointRadius:0}]:[])]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'bottom'}},scales:{y:{title:{display:true,text:'억원'}},x:{grid:{display:false}}}}});}
 async function init(){const [l,f,n,w]=await Promise.all([read('forecast_log.csv',true),read('company_financials.csv',true),read('naver_consensus.csv',true),read('company_watchlist.json')]);
@@ -91,8 +103,8 @@ async function init(){const [l,f,n,w]=await Promise.all([read('forecast_log.csv'
  for(const r of log)r.announce=announced.get(r.company_id+'|'+r.period)||null;
  const periods=[...new Set(log.map(r=>r.period))].sort().reverse();if(!periods.length){const now=new Date(Date.now()+9*3600e3);periods.push(now.getUTCFullYear()+'-Q'+(Math.floor(now.getUTCMonth()/3)+1));}opt(el('period'),'all','전체 분기');periods.forEach(p=>opt(el('period'),p,p));
  const keys=[...new Set(log.filter(r=>num(r.forecast_revenue_100m)!=null).map(r=>r.company_id+'|'+r.period))];keys.sort();
- for(const k of keys){const r=log.find(x=>x.company_id+'|'+x.period===k);opt(el('pick'),k,r.name+' · '+r.period);}
+ PK=keys.map(k=>{const r=log.find(x=>x.company_id+'|'+x.period===k);return {k,id:r.company_id,name:r.name||r.company_id,period:r.period};});fillPick();
  el('status').textContent='관리업체 '+watch.length+'개 · 스냅샷 '+new Set(log.map(r=>r.snapshot_date)).size+'회 · 최근 '+([...new Set(log.map(r=>r.snapshot_date))].sort().at(-1)||'없음')+' · 저장 행 '+log.length+'개';
- el('period').onchange=render;el('model').onchange=render;el('vintage').onchange=render;el('companySearch').oninput=renderUniverse;el('companyCategory').onchange=renderUniverse;el('pick').onchange=renderPath;el('fq').oninput=render;el('xRows').onclick=()=>xls(el('rows').closest('table'),'매출예측_추적');el('xUni').onclick=()=>xls(el('companyUniverse').closest('table'),'매출예측_관리업체');el('xBy').onclick=()=>xls(el('byCompany').closest('table'),'매출예측_업체별성적');render();if(keys.length)renderPath();}
+ el('period').onchange=render;el('model').onchange=render;el('vintage').onchange=render;el('companySearch').oninput=renderUniverse;el('companyCategory').onchange=renderUniverse;el('pick').onchange=renderPath;el('fq').oninput=render;el('pq').oninput=()=>{fillPick();renderPath();};el('xPath').onclick=xPath;el('xRows').onclick=()=>xls(el('rows').closest('table'),'매출예측_추적');el('xUni').onclick=()=>xls(el('companyUniverse').closest('table'),'매출예측_관리업체');el('xBy').onclick=()=>xls(el('byCompany').closest('table'),'매출예측_업체별성적');render();if(keys.length)renderPath();}
 init().catch(e=>{el('notice').hidden=false;el('notice').textContent='불러오기 실패: '+e.message;});
 </script></body></html>
