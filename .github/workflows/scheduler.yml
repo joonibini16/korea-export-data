@@ -31,16 +31,25 @@ jobs:
           21:35 size_breadth.yml breadth.yml breadth_naver.yml bubble.yml corporate_spreads.yml foreign_buy.yml etf.yml hy_long.yml
           22:35 foreign_buy.yml
           EOF
-          now=$(date +%s); best=""; bestw=""
+          # 월간(주말 포함) 실행표: 일 시각 워크플로... — 수출 확정치(15일 공표)·지역별 수출
+          cat > /tmp/mplan <<'EOF'
+          15 10:10 all_export_data.yml
+          15 13:10 regional_exports.yml
+          15 16:10 all_export_data.yml
+          15 17:40 regional_exports.yml
+          16 10:10 all_export_data.yml
+          16 12:10 regional_exports.yml
+          20 11:10 regional_exports.yml
+          EOF
+          now=$(date +%s); : > /tmp/cand
           for d in 0 1 2 3 4 5 6 7; do
-            day=$(TZ=Asia/Seoul date -d "today +$d day" +%Y-%m-%d); dow=$(TZ=Asia/Seoul date -d "$day" +%u)
-            [ "$dow" -ge 6 ] && continue
-            while read -r hm ws; do
-              [ -z "$hm" ] && continue
-              t=$(TZ=Asia/Seoul date -d "$day $hm" +%s)
-              if [ "$t" -gt $((now + 30)) ]; then best=$t; bestw="$ws"; break 2; fi
-            done < <(sed 's/^ *//' /tmp/plan)
+            day=$(TZ=Asia/Seoul date -d "today +$d day" +%Y-%m-%d); dow=$(TZ=Asia/Seoul date -d "$day" +%u); dom=$(TZ=Asia/Seoul date -d "$day" +%d)
+            if [ "$dow" -le 5 ]; then
+              sed 's/^ *//' /tmp/plan | while read -r hm ws; do [ -n "$hm" ] && echo "$(TZ=Asia/Seoul date -d "$day $hm" +%s) $ws"; done >> /tmp/cand
+            fi
+            sed 's/^ *//' /tmp/mplan | while read -r dd hm ws; do [ "$dd" = "$dom" ] && echo "$(TZ=Asia/Seoul date -d "$day $hm" +%s) $ws"; done >> /tmp/cand
           done
+          read -r best bestw < <(sort -n /tmp/cand | awk -v n=$((now + 30)) '$1 > n' | head -1)
           wait=$((best - now)); echo "next slot $(TZ=Asia/Seoul date -d @$best '+%F %H:%M KST') in ${wait}s: $bestw"
           rechain() { gh workflow run scheduler.yml --repo "$REPO" --ref main && echo "re-chained"; }
           if [ "$wait" -gt 20400 ]; then sleep 20400; rechain; exit 0; fi
