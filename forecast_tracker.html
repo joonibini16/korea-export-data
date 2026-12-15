@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>매출 예측 추적</title><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script><script src="./chart_legend.js?v=3"></script><script src="./shell.js?v=46"></script>
-<style>
+<style>.xbtn{padding:6px 12px;border-radius:8px;border:1px solid #3b4a6b;background:#1e2a44;color:#e5e7eb;font-size:12.5px;cursor:pointer;align-self:flex-end}.xbtn:hover{background:#2563eb;border-color:#2563eb}
 :root{font-family:Arial,"Noto Sans KR",sans-serif;color:#18283c;background:#f5f6f8}*{box-sizing:border-box}body{margin:0}main{max-width:1400px;margin:26px auto;padding:0 22px}a{color:#245bb0}nav{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:25px}h1{font-size:30px;margin:0 0 12px}h2{font-size:20px;margin-top:0}p{line-height:1.65}.muted{color:#64748b;font-size:14px}.panel,.card{background:white;border:1px solid #e3e8ef;border-radius:12px;padding:22px;margin-bottom:20px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card strong{display:block;font-size:26px;margin:12px 0}.controls{display:flex;gap:16px;flex-wrap:wrap}label{display:grid;gap:7px;font-size:13px;font-weight:bold}select,input[type=search]{padding:10px;border:1px solid #cad2dc;border-radius:7px;background:white}.chart{height:340px;position:relative}.table{overflow:auto;max-height:620px}table{border-collapse:collapse;width:100%;font-size:14px}thead{position:sticky;top:0;background:white}th,td{padding:10px 12px;border-bottom:1px solid #e3e8ef;text-align:right;white-space:nowrap}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}.win{color:#087f74;font-weight:bold}.lose{color:#b45309}.pending{color:#64748b}.notice{background:#fff7e6;border-left:4px solid #dc990e;padding:15px;margin:16px 0;line-height:1.65}@media(max-width:800px){.cards{grid-template-columns:1fr 1fr}.chart{height:280px}}@media(max-width:480px){.cards{grid-template-columns:1fr}main{padding:0 12px}}
 </style><link rel="stylesheet" href="./shell.css?v=3">
 </head><body><main>
@@ -15,11 +15,11 @@
  <div class="card">컨센서스 평균 오차<strong id="cCons">—</strong><span class="muted">같은 시점 컨센서스 기준</span></div>
  <div class="card">컨센 괴리 방향 적중률<strong id="cDir">—</strong><span class="muted">예측이 컨센보다 높/낮았을 때 실제도 같은 쪽</span></div>
 </div>
-<section class="panel"><h2>전체 관리업체 · 지역 수출 목록 연동</h2><p class="muted">지역·업체 추적과 같은 관리 목록을 사용합니다. 예측·컨센서스·실적은 종목코드와 분기로 연결하며, 자료가 없는 업체도 목록에서 유지합니다.</p><div class="controls"><label>업체명·종목코드 검색<input id="companySearch" type="search" placeholder="업체명 또는 6자리 코드" autocomplete="off"></label><label>업종<select id="companyCategory"><option value="">전체 업종</option></select></label></div><p id="companyCount" class="muted" role="status"></p><div class="table"><table><thead><tr><th>업체</th><th>업종</th><th>분기</th><th>예측 상태</th><th>스냅샷</th><th>매출 예측</th><th>당시 컨센</th><th>실제 매출</th></tr></thead><tbody id="companyUniverse"></tbody></table></div></section>
-<section class="panel"><div class="controls"><label>예측 방식<select id="model"><option value="qoq-elasticity-v1">수출 기반 (직전 분기 탄력도)</option><option value="inventory-qoq-v2">재고 기반 (직전 분기 재고 변화 탄력도)</option><option value="combined-verdict-v1">종합 판단 (수출+재고 가중 · 상회 확률)</option><option value="inventory-lag1-v1">재고 기반 v1 (YoY 회귀, 폐기)</option></select></label><label>분기<select id="period"></select></label><label>비교 시점<select id="vintage"><option value="last">발표 전 마지막 스냅샷</option><option value="m1">1개월 수집 시점</option><option value="m2">2개월 수집 시점</option><option value="m3">3개월 모두 수집 시점</option></select></label></div>
+<section class="panel"><h2>전체 관리업체 · 지역 수출 목록 연동</h2><p class="muted">지역·업체 추적과 같은 관리 목록을 사용합니다. 예측·컨센서스·실적은 종목코드와 분기로 연결하며, 자료가 없는 업체도 목록에서 유지합니다.</p><div class="controls"><label>업체명·종목코드 검색<input id="companySearch" type="search" placeholder="업체명 또는 6자리 코드" autocomplete="off"></label><label>업종<select id="companyCategory"><option value="">전체 업종</option></select></label></div><p id="companyCount" class="muted" role="status"></p><p><button type="button" class="xbtn" id="xUni">엑셀 다운로드</button></p><div class="table"><table><thead><tr><th>업체</th><th>업종</th><th>분기</th><th>예측 상태</th><th>스냅샷</th><th>매출 예측</th><th>당시 컨센</th><th>실제 매출</th></tr></thead><tbody id="companyUniverse"></tbody></table></div></section>
+<section class="panel"><div class="controls"><label>예측 방식<select id="model"><option value="qoq-elasticity-v1">수출 기반 (직전 분기 탄력도)</option><option value="inventory-qoq-v2">재고 기반 (직전 분기 재고 변화 탄력도)</option><option value="combined-verdict-v1">종합 판단 (수출+재고 가중 · 상회 확률)</option><option value="inventory-lag1-v1">재고 기반 v1 (YoY 회귀, 폐기)</option></select></label><label>분기<select id="period"></select></label><label>비교 시점<select id="vintage"><option value="last">발표 전 마지막 스냅샷</option><option value="m1">1개월 수집 시점</option><option value="m2">2개월 수집 시점</option><option value="m3">3개월 모두 수집 시점</option></select></label><label>업체 검색<input id="fq" type="search" placeholder="업체명 또는 6자리 코드" autocomplete="off"></label><button type="button" class="xbtn" id="xRows">엑셀 다운로드</button></div><p id="fqCount" class="muted" role="status"></p>
 <p class="muted">목록은 발표 대기 기업 중 실적 상회 가능성이 높은 순(통합 판단은 상회 확률, 다른 예측 방식은 예측 ÷ 당시 컨센서스 괴리가 큰 순)으로 정렬하고, 실적이 확인된 건은 그 아래 오차가 작은 순으로 둡니다. 실적 발표일은 네이버 데이터에서 해당 분기가 추정치(E)에서 실적으로 바뀐 첫 스냅샷 날짜로 봅니다. 실제 매출은 공시 수집 매출(연결)을 우선 쓰고, 없으면 네이버 실적을 씁니다.</p>
 <div class="table"><table><thead><tr><th>업체</th><th>분기</th><th>스냅샷</th><th>수집 월</th><th>예측</th><th>당시 컨센서스</th><th>예측 vs 컨센</th><th>실제 매출</th><th>예측 오차</th><th>컨센 오차</th><th>더 가까운 쪽</th><th>괴리 방향</th></tr></thead><tbody id="rows"></tbody></table></div></section>
-<section class="panel"><h2>업체별 누적 성적</h2><div class="table"><table><thead><tr><th>업체</th><th>확인 분기 수</th><th>예측 평균 오차</th><th>컨센 평균 오차</th><th>예측이 더 가까운 비율</th><th>괴리 방향 적중</th></tr></thead><tbody id="byCompany"></tbody></table></div></section>
+<section class="panel"><h2>업체별 누적 성적 <button type="button" class="xbtn" id="xBy" style="margin-left:8px;vertical-align:middle">엑셀 다운로드</button></h2><div class="table"><table><thead><tr><th>업체</th><th>확인 분기 수</th><th>예측 평균 오차</th><th>컨센 평균 오차</th><th>예측이 더 가까운 비율</th><th>괴리 방향 적중</th></tr></thead><tbody id="byCompany"></tbody></table></div></section>
 <section class="panel"><h2 id="tTitle">예측 경로</h2><div class="controls"><label>업체 · 분기<select id="pick"></select></label></div><div class="chart"><canvas id="path"></canvas></div><p class="muted">스냅샷마다 저장된 예측(네모)과 컨센서스(X)가 실적 발표 전까지 어떻게 움직였는지, 실제 매출(가로선)과 비교합니다.</p></section>
 <section class="panel"><h2>기준</h2><p class="muted">예측 모형: 매출(t) = 기준 분기 매출 × (추정 분기 수출 ÷ 기준 분기 수출)^β (qoq-elasticity-v1). 스냅샷: 평일 매일 09:10 KST(종합 판단 포함), 그리고 지역 수출 수집(15·16·20일) 후 자동 저장. 모형이 바뀌면 model 열에 버전이 달라져 구분됩니다. 원자료: <a href="./forecast_log.csv">forecast_log.csv</a></p><p id="status" class="muted"></p></section>
 </main>
@@ -31,6 +31,14 @@ const pct=v=>v==null?'—':`${v>0?'+':''}${v.toFixed(1)}%`;
 function csv(t){return t.replace(/^﻿/,'').trim().split(/\r?\n/).map(l=>{const o=[];let v='',q=false;for(let i=0;i<l.length;i++){const c=l[i];if(c==='"'){if(q&&l[i+1]==='"'){v+='"';i++;}else q=!q;}else if(c===','&&!q){o.push(v);v='';}else v+=c;}o.push(v);return o;});}
 function recs(t){const [h,...r]=csv(t);return r.filter(x=>x.some(Boolean)).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]??''])));}
 async function read(p,opt){const r=await fetch(p+'?v='+Date.now(),{cache:'no-store'});if(opt&&!r.ok)return null;if(!r.ok)throw Error(p+': HTTP '+r.status);return r.text();}
+// 엑셀: 화면에 보이는 표(검색·필터 반영) 그대로. '1,234억'·'12.3%' 같은 칸은 숫자로 변환.
+function loadX(){return window.XLSX?Promise.resolve():new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';sc.onload=ok;sc.onerror=()=>no(Error('엑셀 라이브러리 로드 실패'));document.head.append(sc);});}
+async function xls(t,name){try{await loadX();}catch(e){alert(e.message);return;}
+ const H=[...t.tHead.rows[0].cells].map(c=>c.textContent.replace('엑셀 다운로드','').trim()),U=H.map(()=>'');
+ const cell=(x,i)=>{const v=x.textContent.trim(),m=v.match(/^([+\-−]?[\d,]+(?:\.\d+)?)(억|%)?$/);if(!m)return v;if(m[2])U[i]=m[2]==='억'?' (억원)':' (%)';return +m[1].replace(/,/g,'').replace('−','-');};
+ const B=[...t.tBodies[0].rows].filter(r=>r.cells.length>1).map(r=>[...r.cells].map(cell));
+ const ws=XLSX.utils.aoa_to_sheet([H.map((h,i)=>h+U[i]),...B]);ws['!cols']=H.map((h,i)=>({wch:i===0?24:14}));const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'data');
+ const d=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);XLSX.writeFile(wb,`${name}_${el('period').value}_${d}.xlsx`);}
 function opt(s,v,l){const o=document.createElement('option');o.value=v;o.textContent=l;s.append(o);}
 function td(tr,t,cls){const d=document.createElement('td');d.textContent=t;if(cls)d.className=cls;tr.append(d);return d;}
 let log=[],actual=new Map(),announced=new Map(),watch=[],watchById=new Map();
@@ -51,7 +59,8 @@ function evaluate(r){const a=actual.get(r.company_id+'|'+r.period),f=num(r.forec
 function render(){const period=el('period').value,mode=el('vintage').value;el('rows').replaceChildren();
  const model=el('model').value;const groups=new Map();for(const r of log.filter(r=>(r.model||'qoq-elasticity-v1')===model)){const k=r.company_id+'|'+r.period;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r);}
  const all=[];for(const [k,rows] of groups){rows.sort((a,b)=>a.snapshot_date.localeCompare(b.snapshot_date));const s=pickSnapshot(rows,mode);if(s)all.push({s,e:evaluate(s)});}
- const shown=all.filter(x=>period==='all'||x.s.period===period).sort((a,b)=>{// 발표 대기 먼저, 실적 상회 가능성 높은 순(상회 확률 → 없으면 예측÷컨센 괴리), 그다음 실적 확인 건
+ const fq=el('fq').value.trim().toLocaleLowerCase(),hit=x=>!fq||(x.s.name||'').toLocaleLowerCase().includes(fq)||(x.s.company_id||'').includes(fq);
+ const shown=all.filter(x=>(period==='all'||x.s.period===period)&&hit(x)).sort((a,b)=>{// 발표 대기 먼저, 실적 상회 가능성 높은 순(상회 확률 → 없으면 예측÷컨센 괴리), 그다음 실적 확인 건
   const pend=x=>x.e.a==null?0:1;if(pend(a)!==pend(b))return pend(a)-pend(b);
   const sc=x=>{const p=num(x.s.prob_beat_pct);if(p!=null)return p;return x.e.f!=null&&x.e.c?(x.e.f/x.e.c-1)*100:-1e9;};
   return pend(a)===0?sc(b)-sc(a):(a.e.ef??1e9)-(b.e.ef??1e9);});
@@ -59,11 +68,12 @@ function render(){const period=el('period').value,mode=el('vintage').value;el('r
   td(tr,e.f!=null?e.f.toLocaleString()+'억':(s.status_note||'—'));td(tr,e.c!=null?e.c.toLocaleString()+'억':'—');td(tr,(e.f!=null&&e.c?pct((e.f/e.c-1)*100):'—')+(num(s.prob_beat_pct)!=null?' · 상회 '+Math.round(num(s.prob_beat_pct))+'%':''));
   td(tr,e.a!=null?Math.round(e.a).toLocaleString()+'억':'발표 대기','' + (e.a==null?'pending':''));td(tr,e.ef!=null?e.ef.toFixed(1)+'%':'—');td(tr,e.ec!=null?e.ec.toFixed(1)+'%':'—');
   td(tr,e.closer||'—',e.closer==='예측'?'win':e.closer==='컨센'?'lose':'');td(tr,e.dir==null?'—':e.dir?'적중':'빗나감',e.dir?'win':e.dir===false?'lose':'');el('rows').append(tr);}
+el('fqCount').textContent=fq?`검색 "${el('fq').value.trim()}" · ${shown.length}건`:'';
  const done=shown.filter(x=>x.e.ef!=null&&x.e.ec!=null),avg=a=>a.length?a.reduce((s,v)=>s+v,0)/a.length:null,dirs=shown.filter(x=>x.e.dir!=null);
  el('cN').textContent=done.length+'건';el('cNsub').textContent=`예측 ${shown.filter(x=>x.e.f!=null).length}건 중 · 발표 대기 ${shown.filter(x=>x.e.a==null).length}건`;
  const o=avg(done.map(x=>x.e.ef)),c=avg(done.map(x=>x.e.ec));el('cOur').textContent=o==null?'—':o.toFixed(1)+'%';el('cCons').textContent=c==null?'—':c.toFixed(1)+'%';
  el('cDir').textContent=dirs.length?(dirs.filter(x=>x.e.dir).length/dirs.length*100).toFixed(0)+'% ('+dirs.filter(x=>x.e.dir).length+'/'+dirs.length+')':'—';
- el('byCompany').replaceChildren();const byC=new Map();for(const x of all.filter(x=>x.e.ef!=null&&x.e.ec!=null)){if(!byC.has(x.s.name))byC.set(x.s.name,[]);byC.get(x.s.name).push(x.e);}
+ el('byCompany').replaceChildren();const byC=new Map();for(const x of all.filter(x=>x.e.ef!=null&&x.e.ec!=null&&hit(x))){if(!byC.has(x.s.name))byC.set(x.s.name,[]);byC.get(x.s.name).push(x.e);}
  for(const [n,es] of [...byC].sort((a,b)=>b[1].length-a[1].length)){const tr=document.createElement('tr');td(tr,n);td(tr,es.length+'');td(tr,avg(es.map(e=>e.ef)).toFixed(1)+'%');td(tr,avg(es.map(e=>e.ec)).toFixed(1)+'%');
   td(tr,(es.filter(e=>e.closer==='예측').length/es.length*100).toFixed(0)+'%');const d=es.filter(e=>e.dir!=null);td(tr,d.length?d.filter(e=>e.dir).length+'/'+d.length:'—');el('byCompany').append(tr);}
  if(!byC.size){const tr=document.createElement('tr');td(tr,'아직 실적이 발표된 분기가 없습니다. 첫 결과는 3분기 실적 발표(10월 말~11월 중순) 이후 채워집니다.');el('byCompany').append(tr);}renderUniverse();}
@@ -83,6 +93,6 @@ async function init(){const [l,f,n,w]=await Promise.all([read('forecast_log.csv'
  const keys=[...new Set(log.filter(r=>num(r.forecast_revenue_100m)!=null).map(r=>r.company_id+'|'+r.period))];keys.sort();
  for(const k of keys){const r=log.find(x=>x.company_id+'|'+x.period===k);opt(el('pick'),k,r.name+' · '+r.period);}
  el('status').textContent='관리업체 '+watch.length+'개 · 스냅샷 '+new Set(log.map(r=>r.snapshot_date)).size+'회 · 최근 '+([...new Set(log.map(r=>r.snapshot_date))].sort().at(-1)||'없음')+' · 저장 행 '+log.length+'개';
- el('period').onchange=render;el('model').onchange=render;el('vintage').onchange=render;el('companySearch').oninput=renderUniverse;el('companyCategory').onchange=renderUniverse;el('pick').onchange=renderPath;render();if(keys.length)renderPath();}
+ el('period').onchange=render;el('model').onchange=render;el('vintage').onchange=render;el('companySearch').oninput=renderUniverse;el('companyCategory').onchange=renderUniverse;el('pick').onchange=renderPath;el('fq').oninput=render;el('xRows').onclick=()=>xls(el('rows').closest('table'),'매출예측_추적');el('xUni').onclick=()=>xls(el('companyUniverse').closest('table'),'매출예측_관리업체');el('xBy').onclick=()=>xls(el('byCompany').closest('table'),'매출예측_업체별성적');render();if(keys.length)renderPath();}
 init().catch(e=>{el('notice').hidden=false;el('notice').textContent='불러오기 실패: '+e.message;});
 </script></body></html>
