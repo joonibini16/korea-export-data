@@ -1,22 +1,14 @@
 {
-  "updated_at": "2026-12-16T06:59:46+09:00",
+  "updated_at": "2026-12-16T22:40:34+09:00",
   "source": "https://www.data.go.kr/data/15134343/openapi.do",
   "requested_ranges": 649,
-  "received_rows": 60357,
+  "received_rows": 61166,
   "stored_rows": 214641,
   "failures": [
     {
       "sido": "11",
       "query_sido": "11",
-      "hs": "850423",
-      "start": "202401",
-      "end": "202412",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "11",
-      "query_sido": "11",
-      "hs": "850423",
+      "hs": "850422",
       "start": "202601",
       "end": "202611",
       "error": "RemoteDisconnected"
@@ -24,31 +16,7 @@
     {
       "sido": "26",
       "query_sido": "26",
-      "hs": "190230",
-      "start": "202501",
-      "end": "202512",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "26",
-      "query_sido": "26",
-      "hs": "850421",
-      "start": "202601",
-      "end": "202611",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "26",
-      "query_sido": "26",
-      "hs": "850423",
-      "start": "202401",
-      "end": "202412",
-      "error": "URLError"
-    },
-    {
-      "sido": "26",
-      "query_sido": "26",
-      "hs": "853529",
+      "hs": "853224",
       "start": "202501",
       "end": "202512",
       "error": "RemoteDisconnected"
@@ -57,8 +25,8 @@
       "sido": "26",
       "query_sido": "26",
       "hs": "853690",
-      "start": "202601",
-      "end": "202611",
+      "start": "202501",
+      "end": "202512",
       "error": "RemoteDisconnected"
     },
     {
@@ -67,52 +35,20 @@
       "hs": "903090",
       "start": "202601",
       "end": "202611",
-      "error": "URLError"
+      "error": "RemoteDisconnected"
     },
     {
       "sido": "27",
       "query_sido": "27",
-      "hs": "842010",
-      "start": "202201",
-      "end": "202212",
-      "error": "URLError"
-    },
-    {
-      "sido": "27",
-      "query_sido": "27",
-      "hs": "842010",
-      "start": "202401",
-      "end": "202412",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "28",
-      "query_sido": "28",
-      "hs": "820740",
-      "start": "202501",
-      "end": "202512",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "28",
-      "query_sido": "28",
-      "hs": "840820",
-      "start": "202001",
-      "end": "202012",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "28",
-      "query_sido": "28",
-      "hs": "850110",
+      "hs": "284190",
       "start": "202601",
       "end": "202611",
       "error": "RemoteDisconnected"
     },
     {
-      "sido": "30",
-      "query_sido": "30",
-      "hs": "903141",
+      "sido": "28",
+      "query_sido": "28",
+      "hs": "392690",
       "start": "202601",
       "end": "202611",
       "error": "URLError"
@@ -120,26 +56,18 @@
     {
       "sido": "31",
       "query_sido": "31",
-      "hs": "282300",
+      "hs": "282690",
       "start": "202501",
       "end": "202512",
-      "error": "URLError"
-    },
-    {
-      "sido": "31",
-      "query_sido": "31",
-      "hs": "710691",
-      "start": "202501",
-      "end": "202512",
-      "error": "URLError"
-    },
-    {
-      "sido": "31",
-      "query_sido": "31",
-      "hs": "850421",
-      "start": "202201",
-      "end": "202212",
       "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "31",
+      "query_sido": "31",
+      "hs": "850164",
+      "start": "202501",
+      "end": "202512",
+      "error": "URLError"
     },
     {
       "sido": "31",
@@ -147,15 +75,7 @@
       "hs": "850422",
       "start": "202001",
       "end": "202012",
-      "error": "empty response; not zero"
-    },
-    {
-      "sido": "31",
-      "query_sido": "31",
-      "hs": "850422",
-      "start": "202601",
-      "end": "202611",
-      "error": "URLError"
+      "error": "RemoteDisconnected"
     },
     {
       "sido": "31",
@@ -163,7 +83,7 @@
       "hs": "850423",
       "start": "202101",
       "end": "202112",
-      "error": "RemoteDisconnected"
+      "error": "empty response; not zero"
     },
     {
       "sido": "31",
@@ -171,7 +91,15 @@
       "hs": "850423",
       "start": "202301",
       "end": "202312",
-      "error": "empty response; not zero"
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "31",
+      "query_sido": "31",
+      "hs": "850423",
+      "start": "202501",
+      "end": "202512",
+      "error": "RemoteDisconnected"
     },
     {
       "sido": "31",
@@ -179,23 +107,7 @@
       "hs": "850423",
       "start": "202601",
       "end": "202611",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "31",
-      "query_sido": "31",
-      "hs": "850760",
-      "start": "202501",
-      "end": "202512",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "31",
-      "query_sido": "31",
-      "hs": "850790",
-      "start": "202501",
-      "end": "202512",
-      "error": "RemoteDisconnected"
+      "error": "empty response; not zero"
     },
     {
       "sido": "31",
@@ -208,10 +120,18 @@
     {
       "sido": "36",
       "query_sido": "36",
+      "hs": "330410",
+      "start": "202501",
+      "end": "202512",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "36",
+      "query_sido": "36",
       "hs": "380190",
       "start": "202001",
       "end": "202012",
-      "error": "empty response; not zero"
+      "error": "RemoteDisconnected"
     },
     {
       "sido": "36",
@@ -227,12 +147,12 @@
       "hs": "380190",
       "start": "202601",
       "end": "202611",
-      "error": "empty response; not zero"
+      "error": "RemoteDisconnected"
     },
     {
-      "sido": "41",
-      "query_sido": "41",
-      "hs": "190230",
+      "sido": "36",
+      "query_sido": "36",
+      "hs": "382499",
       "start": "202501",
       "end": "202512",
       "error": "RemoteDisconnected"
@@ -248,31 +168,7 @@
     {
       "sido": "41",
       "query_sido": "41",
-      "hs": "300249",
-      "start": "202601",
-      "end": "202611",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "41",
-      "query_sido": "41",
-      "hs": "300490",
-      "start": "202601",
-      "end": "202611",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "41",
-      "query_sido": "41",
-      "hs": "845611",
-      "start": "202601",
-      "end": "202611",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "41",
-      "query_sido": "41",
-      "hs": "847989",
+      "hs": "330499",
       "start": "202501",
       "end": "202512",
       "error": "RemoteDisconnected"
@@ -280,7 +176,7 @@
     {
       "sido": "41",
       "query_sido": "41",
-      "hs": "848620",
+      "hs": "844332",
       "start": "202601",
       "end": "202611",
       "error": "RemoteDisconnected"
@@ -288,44 +184,60 @@
     {
       "sido": "41",
       "query_sido": "41",
+      "hs": "851779",
+      "start": "202001",
+      "end": "202012",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "41",
+      "query_sido": "41",
+      "hs": "851779",
+      "start": "202101",
+      "end": "202112",
+      "error": "empty response; not zero"
+    },
+    {
+      "sido": "41",
+      "query_sido": "41",
+      "hs": "903082",
+      "start": "202501",
+      "end": "202512",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "43",
+      "query_sido": "43",
+      "hs": "210690",
+      "start": "202601",
+      "end": "202611",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "43",
+      "query_sido": "43",
+      "hs": "382499",
+      "start": "202601",
+      "end": "202611",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "43",
+      "query_sido": "43",
+      "hs": "850421",
+      "start": "202001",
+      "end": "202012",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "43",
+      "query_sido": "43",
       "hs": "850421",
       "start": "202501",
       "end": "202512",
       "error": "RemoteDisconnected"
     },
     {
-      "sido": "41",
-      "query_sido": "41",
-      "hs": "851779",
-      "start": "202001",
-      "end": "202012",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "41",
-      "query_sido": "41",
-      "hs": "851779",
-      "start": "202101",
-      "end": "202112",
-      "error": "empty response; not zero"
-    },
-    {
-      "sido": "43",
-      "query_sido": "43",
-      "hs": "330499",
-      "start": "202601",
-      "end": "202611",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "43",
-      "query_sido": "43",
-      "hs": "850422",
-      "start": "202001",
-      "end": "202012",
-      "error": "RemoteDisconnected"
-    },
-    {
       "sido": "43",
       "query_sido": "43",
       "hs": "850422",
@@ -339,7 +251,7 @@
       "hs": "850423",
       "start": "202001",
       "end": "202012",
-      "error": "RemoteDisconnected"
+      "error": "empty response; not zero"
     },
     {
       "sido": "43",
@@ -355,6 +267,30 @@
       "hs": "850423",
       "start": "202501",
       "end": "202512",
+      "error": "empty response; not zero"
+    },
+    {
+      "sido": "43",
+      "query_sido": "43",
+      "hs": "853400",
+      "start": "202601",
+      "end": "202611",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "43",
+      "query_sido": "43",
+      "hs": "853620",
+      "start": "202501",
+      "end": "202512",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "43",
+      "query_sido": "43",
+      "hs": "853720",
+      "start": "202601",
+      "end": "202611",
       "error": "RemoteDisconnected"
     },
     {
@@ -371,12 +307,12 @@
       "hs": "854142",
       "start": "202101",
       "end": "202112",
-      "error": "RemoteDisconnected"
+      "error": "empty response; not zero"
     },
     {
       "sido": "43",
       "query_sido": "43",
-      "hs": "854232",
+      "hs": "854142",
       "start": "202601",
       "end": "202611",
       "error": "RemoteDisconnected"
@@ -392,10 +328,26 @@
     {
       "sido": "44",
       "query_sido": "44",
-      "hs": "848690",
+      "hs": "848640",
       "start": "202601",
       "end": "202611",
       "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "44",
+      "query_sido": "44",
+      "hs": "850421",
+      "start": "202001",
+      "end": "202012",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "44",
+      "query_sido": "44",
+      "hs": "850421",
+      "start": "202101",
+      "end": "202112",
+      "error": "URLError"
     },
     {
       "sido": "44",
@@ -411,7 +363,7 @@
       "hs": "850423",
       "start": "202101",
       "end": "202112",
-      "error": "URLError"
+      "error": "RemoteDisconnected"
     },
     {
       "sido": "44",
@@ -419,7 +371,7 @@
       "hs": "850423",
       "start": "202201",
       "end": "202212",
-      "error": "empty response; not zero"
+      "error": "URLError"
     },
     {
       "sido": "44",
@@ -427,7 +379,7 @@
       "hs": "850423",
       "start": "202501",
       "end": "202512",
-      "error": "RemoteDisconnected"
+      "error": "empty response; not zero"
     },
     {
       "sido": "44",
@@ -440,15 +392,15 @@
     {
       "sido": "44",
       "query_sido": "44",
-      "hs": "854232",
-      "start": "202601",
-      "end": "202611",
+      "hs": "853720",
+      "start": "202001",
+      "end": "202012",
       "error": "RemoteDisconnected"
     },
     {
       "sido": "47",
       "query_sido": "47",
-      "hs": "847989",
+      "hs": "851713",
       "start": "202601",
       "end": "202611",
       "error": "RemoteDisconnected"
@@ -459,7 +411,7 @@
       "hs": "852589",
       "start": "202001",
       "end": "202012",
-      "error": "RemoteDisconnected"
+      "error": "empty response; not zero"
     },
     {
       "sido": "47",
@@ -470,19 +422,11 @@
       "error": "RemoteDisconnected"
     },
     {
-      "sido": "47",
-      "query_sido": "47",
-      "hs": "854449",
-      "start": "202601",
-      "end": "202611",
-      "error": "RemoteDisconnected"
-    },
-    {
       "sido": "48",
       "query_sido": "48",
-      "hs": "840211",
-      "start": "202001",
-      "end": "202012",
+      "hs": "210390",
+      "start": "202501",
+      "end": "202512",
       "error": "RemoteDisconnected"
     },
     {
@@ -496,17 +440,9 @@
     {
       "sido": "48",
       "query_sido": "48",
-      "hs": "850422",
-      "start": "202101",
-      "end": "202112",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "sido": "48",
-      "query_sido": "48",
-      "hs": "850422",
-      "start": "202301",
-      "end": "202312",
+      "hs": "850421",
+      "start": "202501",
+      "end": "202512",
       "error": "RemoteDisconnected"
     },
     {
@@ -515,30 +451,46 @@
       "hs": "880240",
       "start": "202301",
       "end": "202312",
-      "error": "empty response; not zero"
-    },
-    {
-      "sido": "51",
-      "query_sido": "51",
-      "hs": "300249",
-      "start": "202607",
-      "end": "202611",
       "error": "RemoteDisconnected"
     },
     {
       "sido": "51",
       "query_sido": "42",
-      "hs": "300490",
+      "hs": "300249",
       "start": "202501",
       "end": "202512",
+      "error": "API_ERROR_99"
+    },
+    {
+      "sido": "51",
+      "query_sido": "42",
+      "hs": "300490",
+      "start": "202601",
+      "end": "202606",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "51",
+      "query_sido": "42",
+      "hs": "854460",
+      "start": "202201",
+      "end": "202212",
+      "error": "API_ERROR_99"
+    },
+    {
+      "sido": "52",
+      "query_sido": "52",
+      "hs": "210390",
+      "start": "202607",
+      "end": "202611",
       "error": "RemoteDisconnected"
     },
     {
       "sido": "52",
       "query_sido": "45",
       "hs": "282690",
-      "start": "202101",
-      "end": "202112",
+      "start": "202201",
+      "end": "202212",
       "error": "API_ERROR_99"
     },
     {
@@ -552,17 +504,33 @@
     {
       "sido": "52",
       "query_sido": "45",
-      "hs": "854442",
-      "start": "202601",
-      "end": "202606",
-      "error": "API_ERROR_99"
+      "hs": "741021",
+      "start": "202501",
+      "end": "202512",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "52",
+      "query_sido": "52",
+      "hs": "741021",
+      "start": "202607",
+      "end": "202611",
+      "error": "RemoteDisconnected"
     },
     {
       "sido": "52",
       "query_sido": "45",
-      "hs": "870192",
+      "hs": "854442",
       "start": "202501",
       "end": "202512",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "sido": "52",
+      "query_sido": "52",
+      "hs": "854449",
+      "start": "202607",
+      "end": "202611",
       "error": "RemoteDisconnected"
     }
   ],
