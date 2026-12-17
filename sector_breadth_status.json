@@ -1,18 +1,20 @@
 {
- "updated_at": "2026-12-17T16:43:39+09:00",
+ "updated_at": "2026-12-18T07:38:41+09:00",
  "source": "KIND 상장법인목록 + 네이버 fchart 확정 종가",
  "confirmed_through": "2026-12-17",
  "groups": {
   "KOSDAQ|소프트웨어 개발 및 공급업": {
    "market": "KOSDAQ",
    "sector": "소프트웨어 개발 및 공급업",
-   "target": 180,
+   "target": 181,
    "success": 180,
-   "unavailable": [],
-   "members": "5044f3487a2110028166008471c260d71720eb846d0ebf3c98905ed1fd0911d6",
+   "unavailable": [
+    "0012G0"
+   ],
+   "members": "6af544eca6ff175b83f1b52d18b2c831a7b35f03cee75fb8e699a406732d87c1",
    "latest": "2026-12-17",
-   "updated_at": "2026-12-17T16:43:39+09:00",
-   "observations": 364
+   "updated_at": "2026-12-18T07:38:41+09:00",
+   "observations": 363
   },
   "KOSDAQ|특수 목적용 기계 제조업": {
    "market": "KOSDAQ",
@@ -3151,7 +3153,7 @@
   "KOSDAQ|특수 목적용 기계 제조업": 0
  },
  "issues": [],
- "listed": 2663,
+ "listed": 2664,
  "industry_total": 262,
  "industry_done": 262,
  "stock_done": 2663
