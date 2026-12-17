@@ -11,10 +11,8 @@
       "reviewed_period": "2026-Q2",
       "name": "심텍",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "353200",
@@ -25,10 +23,9 @@
       "reviewed_period": "2026-Q2",
       "name": "대덕전자",
       "expected_quarters": 27,
-      "complete_quarters": 25,
+      "complete_quarters": 26,
       "missing_periods": [
-        "2020-Q1",
-        "2026-Q3"
+        "2020-Q1"
       ]
     },
     {
@@ -40,15 +37,14 @@
       "reviewed_period": "2026-Q2",
       "name": "이수페타시스",
       "expected_quarters": 27,
-      "complete_quarters": 20,
+      "complete_quarters": 21,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
         "2020-Q3",
         "2020-Q4",
         "2021-Q1",
-        "2021-Q2",
-        "2026-Q3"
+        "2021-Q2"
       ]
     },
     {
@@ -140,10 +136,8 @@
       "reviewed_period": "2026-Q2",
       "name": "코리아써키트",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "051370",
@@ -154,10 +148,8 @@
       "reviewed_period": "2026-Q2",
       "name": "인터플렉스",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "090460",
@@ -568,10 +560,8 @@
       "reviewed_period": "2026-Q2",
       "name": "티씨케이",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "166090",
@@ -702,10 +692,8 @@
       "reviewed_period": "2026-Q2",
       "name": "HD현대일렉트릭",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "298040",
@@ -716,10 +704,8 @@
       "reviewed_period": "2026-Q2",
       "name": "효성중공업",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "010120",
@@ -730,10 +716,8 @@
       "reviewed_period": "2026-Q2",
       "name": "LS ELECTRIC",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "103590",
@@ -744,10 +728,8 @@
       "reviewed_period": "2026-Q2",
       "name": "일진전기",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "LS-CABLE",
@@ -892,14 +874,13 @@
       "reviewed_period": "2026-Q2",
       "name": "엘앤에프",
       "expected_quarters": 27,
-      "complete_quarters": 21,
+      "complete_quarters": 22,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
         "2020-Q3",
         "2020-Q4",
-        "2021-Q1",
-        "2026-Q3"
+        "2021-Q1"
       ]
     },
     {
@@ -911,7 +892,7 @@
       "reviewed_period": "2026-Q2",
       "name": "포스코퓨처엠",
       "expected_quarters": 27,
-      "complete_quarters": 18,
+      "complete_quarters": 19,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
@@ -920,8 +901,7 @@
         "2021-Q1",
         "2021-Q2",
         "2021-Q3",
-        "2021-Q4",
-        "2026-Q3"
+        "2021-Q4"
       ]
     },
     {
@@ -1704,10 +1684,8 @@
       "reviewed_period": "2026-Q2",
       "name": "인텍플러스",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "131290",
@@ -1718,10 +1696,9 @@
       "reviewed_period": "2026-Q2",
       "name": "티에스이",
       "expected_quarters": 27,
-      "complete_quarters": 25,
+      "complete_quarters": 26,
       "missing_periods": [
-        "2024-Q1",
-        "2026-Q3"
+        "2024-Q1"
       ]
     },
     {
@@ -1733,7 +1710,7 @@
       "reviewed_period": "2026-Q2",
       "name": "엑시콘",
       "expected_quarters": 27,
-      "complete_quarters": 12,
+      "complete_quarters": 13,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
@@ -1748,8 +1725,7 @@
         "2022-Q3",
         "2022-Q4",
         "2024-Q3",
-        "2024-Q4",
-        "2026-Q3"
+        "2024-Q4"
       ]
     },
     {
@@ -1761,7 +1737,7 @@
       "reviewed_period": "2026-Q2",
       "name": "기가비스",
       "expected_quarters": 27,
-      "complete_quarters": 6,
+      "complete_quarters": 7,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
@@ -1782,8 +1758,7 @@
         "2024-Q1",
         "2024-Q2",
         "2024-Q3",
-        "2024-Q4",
-        "2026-Q3"
+        "2024-Q4"
       ]
     },
     {
@@ -1995,10 +1970,8 @@
       "reviewed_period": "2026-Q2",
       "name": "디아이",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "086390",
@@ -2030,15 +2003,14 @@
       "reviewed_period": "2026-Q2",
       "name": "와이씨",
       "expected_quarters": 27,
-      "complete_quarters": 20,
+      "complete_quarters": 21,
       "missing_periods": [
         "2024-Q4",
         "2025-Q1",
         "2025-Q2",
         "2025-Q3",
         "2025-Q4",
-        "2026-Q1",
-        "2026-Q3"
+        "2026-Q1"
       ]
     },
     {
@@ -2068,14 +2040,13 @@
       "reviewed_period": "2026-Q2",
       "name": "테크윙",
       "expected_quarters": 27,
-      "complete_quarters": 21,
+      "complete_quarters": 22,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
         "2020-Q3",
         "2020-Q4",
-        "2021-Q1",
-        "2026-Q3"
+        "2021-Q1"
       ]
     },
     {
@@ -2087,10 +2058,8 @@
       "reviewed_period": "2026-Q2",
       "name": "제이티",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "253590",
@@ -2101,7 +2070,7 @@
       "reviewed_period": "2026-Q2",
       "name": "네오셈",
       "expected_quarters": 27,
-      "complete_quarters": 15,
+      "complete_quarters": 16,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
@@ -2113,8 +2082,7 @@
         "2022-Q2",
         "2022-Q3",
         "2024-Q3",
-        "2025-Q3",
-        "2026-Q3"
+        "2025-Q3"
       ]
     },
     {
@@ -2594,7 +2562,7 @@
       "reviewed_period": "2026-Q2",
       "name": "코스모신소재",
       "expected_quarters": 27,
-      "complete_quarters": 18,
+      "complete_quarters": 19,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
@@ -2603,8 +2571,7 @@
         "2021-Q1",
         "2021-Q2",
         "2021-Q3",
-        "2023-Q1",
-        "2026-Q3"
+        "2023-Q1"
       ]
     },
     {
@@ -2616,7 +2583,7 @@
       "reviewed_period": "2026-Q2",
       "name": "코스모화학",
       "expected_quarters": 27,
-      "complete_quarters": 18,
+      "complete_quarters": 19,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
@@ -2625,8 +2592,7 @@
         "2021-Q1",
         "2021-Q2",
         "2021-Q3",
-        "2023-Q1",
-        "2026-Q3"
+        "2023-Q1"
       ]
     },
     {
@@ -2954,15 +2920,14 @@
       "reviewed_period": "2026-Q2",
       "name": "하나기술",
       "expected_quarters": 27,
-      "complete_quarters": 20,
+      "complete_quarters": 21,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
         "2020-Q3",
         "2020-Q4",
         "2021-Q3",
-        "2025-Q3",
-        "2026-Q3"
+        "2025-Q3"
       ]
     },
     {
@@ -2974,10 +2939,9 @@
       "reviewed_period": "2026-Q2",
       "name": "SFA넥셀",
       "expected_quarters": 27,
-      "complete_quarters": 25,
+      "complete_quarters": 26,
       "missing_periods": [
-        "2020-Q1",
-        "2026-Q3"
+        "2020-Q1"
       ]
     },
     {
@@ -2989,10 +2953,8 @@
       "reviewed_period": "2026-Q2",
       "name": "엠플러스",
       "expected_quarters": 27,
-      "complete_quarters": 26,
-      "missing_periods": [
-        "2026-Q3"
-      ]
+      "complete_quarters": 27,
+      "missing_periods": []
     },
     {
       "company_id": "372170",
@@ -3003,7 +2965,7 @@
       "reviewed_period": "2026-Q2",
       "name": "윤성에프앤씨",
       "expected_quarters": 27,
-      "complete_quarters": 13,
+      "complete_quarters": 14,
       "missing_periods": [
         "2020-Q1",
         "2020-Q2",
@@ -3017,8 +2979,7 @@
         "2022-Q2",
         "2022-Q3",
         "2022-Q4",
-        "2023-Q4",
-        "2026-Q3"
+        "2023-Q4"
       ]
     },
     {
@@ -6814,6 +6775,294 @@
       "metric": "backlog",
       "source": "https://kind.krx.co.kr/external/2021/05/17/002285/20210517005351/11013.htm",
       "reason": "non-number '-'"
+    },
+    {
+      "company_id": "LS-CABLE",
+      "period": "2026-Q3",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/001106/20261116002649/11013.htm",
+      "reason": "전선 부문 행 없음"
+    },
+    {
+      "company_id": "007660",
+      "period": "2020-Q1",
+      "source": "https://kind.krx.co.kr/external/2020/05/18/000504/20200518001270/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2020-Q2",
+      "source": "https://kind.krx.co.kr/external/2020/08/14/001016/20200814002930/11012.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2020-Q3",
+      "source": "https://kind.krx.co.kr/external/2020/11/16/001733/20201116003891/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2020-Q4",
+      "source": "https://kind.krx.co.kr/external/2021/04/05/001063/20210405002370/11011.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2021-Q1",
+      "source": "https://kind.krx.co.kr/external/2021/05/17/002285/20210517005351/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2021-Q2",
+      "source": "https://kind.krx.co.kr/external/2021/08/17/002515/20210817007743/11012.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "025560",
+      "period": "2021-Q1",
+      "source": "https://kind.krx.co.kr/external/2021/05/17/000236/20210517000505/11013.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "066970",
+      "period": "2020-Q1",
+      "source": "https://kind.krx.co.kr/external/2020/05/11/000174/20200511000333/11013.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "066970",
+      "period": "2020-Q2",
+      "source": "https://kind.krx.co.kr/external/2020/08/14/002465/20200814007424/11012.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "066970",
+      "period": "2020-Q3",
+      "source": "https://kind.krx.co.kr/external/2020/11/13/000991/20201113002054/11013.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "066970",
+      "period": "2020-Q4",
+      "source": "https://kind.krx.co.kr/external/2021/03/09/000618/20210309001737/11011.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "066970",
+      "period": "2021-Q1",
+      "source": "https://kind.krx.co.kr/external/2021/05/14/001389/20210514002797/11013.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "086390",
+      "period": "2023-Q4",
+      "source": "https://kind.krx.co.kr/external/2024/03/15/000610/20240315002258/11011.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "086390",
+      "period": "2024-Q1",
+      "source": "https://kind.krx.co.kr/external/2024/05/17/000137/20240517000317/11013.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "086390",
+      "period": "2026-Q3",
+      "source": "https://kind.krx.co.kr/external/2026/11/12/000443/20261112000896/11013.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "092870",
+      "period": "2022-Q4",
+      "source": "https://kind.krx.co.kr/external/2023/03/20/001455/20230320006238/11011.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "092870",
+      "period": "2024-Q3",
+      "source": "https://kind.krx.co.kr/external/2024/11/14/001769/20241114003903/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "092870",
+      "period": "2024-Q4",
+      "source": "https://kind.krx.co.kr/external/2025/03/17/001315/20250317005541/11011.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "131290",
+      "period": "2024-Q1",
+      "source": "https://kind.krx.co.kr/external/2024/05/16/000969/20240516002282/11013.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "232140",
+      "period": "2024-Q4",
+      "source": "https://kind.krx.co.kr/external/2025/03/18/001926/20250318009061/11011.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2025-Q1",
+      "source": "https://kind.krx.co.kr/external/2025/05/14/000867/20250514001856/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2025-Q2",
+      "source": "https://kind.krx.co.kr/external/2025/08/14/001545/20250814004626/11012.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2025-Q3",
+      "source": "https://kind.krx.co.kr/external/2025/11/14/001768/20251114003968/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2025-Q4",
+      "source": "https://kind.krx.co.kr/external/2026/03/18/001768/20260318008103/11011.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2026-Q1",
+      "source": "https://kind.krx.co.kr/external/2026/05/15/002024/20260515004490/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "253590",
+      "period": "2021-Q3",
+      "source": "https://kind.krx.co.kr/external/2021/11/15/001369/20211115002840/11013.htm",
+      "reason": "USD 합계 산식 불일치"
+    },
+    {
+      "company_id": "253590",
+      "period": "2021-Q4",
+      "source": "https://kind.krx.co.kr/external/2022/08/03/000371/20220803000946/11011.htm",
+      "reason": "USD 합계 산식 불일치"
+    },
+    {
+      "company_id": "253590",
+      "period": "2022-Q2",
+      "source": "https://kind.krx.co.kr/external/2022/08/12/000501/20220812001290/11012.htm",
+      "reason": "USD 합계 없음"
+    },
+    {
+      "company_id": "253590",
+      "period": "2022-Q3",
+      "source": "https://kind.krx.co.kr/external/2022/11/14/000259/20221114000534/11013.htm",
+      "reason": "USD 합계 없음"
+    },
+    {
+      "company_id": "253590",
+      "period": "2024-Q3",
+      "source": "https://kind.krx.co.kr/external/2024/11/14/000522/20241114001065/11013.htm",
+      "reason": "USD 합계 없음"
+    },
+    {
+      "company_id": "277880",
+      "period": "2025-Q1",
+      "source": "https://kind.krx.co.kr/external/2025/05/15/000477/20250515001081/11013.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "277880",
+      "period": "2026-Q1",
+      "source": "https://kind.krx.co.kr/external/2026/05/12/000516/20260512001211/11013.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "277880",
+      "period": "2026-Q2",
+      "source": "https://kind.krx.co.kr/external/2026/08/14/001253/20260814004156/11012.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "277880",
+      "period": "2026-Q3",
+      "source": "https://kind.krx.co.kr/external/2026/12/15/000732/20261215001586/11013.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "290670",
+      "period": "2022-Q2",
+      "source": "https://kind.krx.co.kr/external/2022/08/16/000795/20220816002543/11012.htm",
+      "reason": "unit not found"
+    },
+    {
+      "company_id": "299030",
+      "period": "2020-Q4",
+      "source": "https://kind.krx.co.kr/external/2021/03/31/001340/20210331003231/11011.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "299030",
+      "period": "2021-Q3",
+      "source": "https://kind.krx.co.kr/external/2021/11/15/000342/20211115000682/11013.htm",
+      "reason": "unexpected total row width 5"
+    },
+    {
+      "company_id": "372170",
+      "period": "2022-Q4",
+      "source": "https://kind.krx.co.kr/external/2023/12/15/000846/20231215001205/11011.htm",
+      "reason": "unexpected total row width 8"
+    },
+    {
+      "company_id": "372170",
+      "period": "2023-Q4",
+      "source": "https://kind.krx.co.kr/external/2024/03/21/000277/20240321001432/11011.htm",
+      "reason": "unexpected total row width 8"
+    },
+    {
+      "company_id": "003670",
+      "period": "2020-Q1",
+      "source": "https://kind.krx.co.kr/external/2020/05/15/002626/20200515005907/11013.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2020-Q2",
+      "source": "https://kind.krx.co.kr/external/2020/08/13/000588/20200813001666/11012.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2020-Q3",
+      "source": "https://kind.krx.co.kr/external/2020/11/13/000734/20201113001586/11013.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2020-Q4",
+      "source": "https://kind.krx.co.kr/external/2021/05/12/000549/20210512001288/11011.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2021-Q1",
+      "source": "https://kind.krx.co.kr/external/2021/05/14/001319/20210514002625/11013.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2021-Q2",
+      "source": "https://kind.krx.co.kr/external/2021/08/13/000483/20210813001384/11012.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2021-Q3",
+      "source": "https://kind.krx.co.kr/external/2021/11/15/000584/20211115001194/11013.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2021-Q4",
+      "source": "https://kind.krx.co.kr/external/2022/03/11/001533/20220311003400/11011.htm",
+      "reason": "수주잔고 총액 문구 없음"
     }
   ]
 }

@@ -1165,6 +1165,16 @@
       "notes": ""
     },
     {
+      "company_id": "003160",
+      "period": "2026-Q3",
+      "raw_value": "147926",
+      "raw_unit": "KRW_million",
+      "scope": "반도체 검사장비·검사보드 등 공시 수주상황 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/12/000413/20261112000833/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "003670",
       "period": "2022-Q1",
       "raw_value": "72681",
@@ -1341,6 +1351,16 @@
       "raw_unit": "KRW_million",
       "scope": "산업로·보수공사 등 10억원 이상 계약",
       "source": "https://kind.krx.co.kr/external/2026/09/02/000598/20260902001619/11012.htm",
+      "status": "공시 확인",
+      "notes": "양극재·음극재 잔고가 아닙니다. 에너지소재사업 수주잔고 금액은 미기재."
+    },
+    {
+      "company_id": "003670",
+      "period": "2026-Q3",
+      "raw_value": "43418",
+      "raw_unit": "KRW_million",
+      "scope": "산업로·보수공사 등 10억원 이상 계약",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/000534/20261113001057/11013.htm",
       "status": "공시 확인",
       "notes": "양극재·음극재 잔고가 아닙니다. 에너지소재사업 수주잔고 금액은 미기재."
     },
@@ -1525,6 +1545,16 @@
       "notes": ""
     },
     {
+      "company_id": "005070",
+      "period": "2026-Q3",
+      "raw_value": "0",
+      "raw_unit": "KRW_100m",
+      "scope": "공시된 양극활물질 등 공급계약 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/000694/20261116001684/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "005420",
       "period": "2021-Q4",
       "raw_value": "22050",
@@ -1701,6 +1731,16 @@
       "raw_unit": "KRW_100m",
       "scope": "공시된 양극활물질(코스모신소재) 등 공급계약 합계",
       "source": "https://kind.krx.co.kr/external/2026/09/30/000549/20260930001449/11012.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
+      "company_id": "005420",
+      "period": "2026-Q3",
+      "raw_value": "0",
+      "raw_unit": "KRW_100m",
+      "scope": "공시된 양극활물질(코스모신소재) 등 공급계약 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/001582/20261116003792/11013.htm",
       "status": "공시 확인",
       "notes": ""
     },
@@ -2025,6 +2065,16 @@
       "status": "공시 확인"
     },
     {
+      "company_id": "007660",
+      "period": "2026-Q3",
+      "raw_value": "784888",
+      "raw_unit": "KRW_million",
+      "scope": "PCB 공시 수주상황",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/001407/20261116003359/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "007810",
       "period": "2020-Q1",
       "raw_value": "97414",
@@ -2285,6 +2335,16 @@
       "notes": "분기말 공시 수주상황 표의 합계 금액. 품목별 잔고 합계 대조. 신규 수주액과 기초 잔고를 혼동하지 않음."
     },
     {
+      "company_id": "007810",
+      "period": "2026-Q3",
+      "raw_value": "907665",
+      "raw_unit": "KRW_million",
+      "scope": "PCB·FPCB 공시 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/001142/20261113002425/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "010120",
       "period": "2020-Q1",
       "raw_value": "8703",
@@ -2541,6 +2601,16 @@
       "raw_unit": "KRW_100m",
       "scope": "LS ELECTRIC 본체 합계·자회사 별도",
       "source": "https://kind.krx.co.kr/external/2026/08/14/002524/20260814008791/11012.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
+      "company_id": "010120",
+      "period": "2026-Q3",
+      "raw_value": "70430",
+      "raw_unit": "KRW_100m",
+      "scope": "LS ELECTRIC 본체 합계·자회사 별도",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/002306/20261116005504/11013.htm",
       "status": "공시 확인",
       "notes": ""
     },
@@ -3075,6 +3145,16 @@
       "notes": "공시 수주상황의 명시적 잔고 금액 · 품목별 합계 대조"
     },
     {
+      "company_id": "051370",
+      "period": "2026-Q3",
+      "raw_value": "10390",
+      "raw_unit": "KRW_million",
+      "scope": "FPCB 공시 수주상황",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/001490/20261113003178/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "064290",
       "period": "2020-Q1",
       "raw_value": "20329",
@@ -3331,6 +3411,16 @@
       "raw_unit": "KRW_million",
       "scope": "반도체·2차전지 외관검사 장비 수주상황 합계",
       "source": "https://kind.krx.co.kr/external/2026/08/14/001934/20260814006611/11012.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
+      "company_id": "064290",
+      "period": "2026-Q3",
+      "raw_value": "174334",
+      "raw_unit": "KRW_million",
+      "scope": "반도체·2차전지 외관검사 장비 수주상황 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/000184/20261113000240/11013.htm",
       "status": "공시 확인",
       "notes": ""
     },
@@ -3595,6 +3685,16 @@
       "status": "공시 확인"
     },
     {
+      "company_id": "064760",
+      "period": "2026-Q3",
+      "raw_value": "2450.5",
+      "raw_unit": "KRW_100m",
+      "scope": "탄소제품·SiC 등 공시 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/12/000860/20261112001670/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "066970",
       "period": "2021-Q2",
       "raw_value": "2.44349500109E+12",
@@ -3801,6 +3901,16 @@
       "raw_unit": "KRW",
       "scope": "공개 양극재 계약 합계·일부 계약 제외",
       "source": "https://kind.krx.co.kr/external/2026/08/14/000627/20260814002035/11012.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
+      "company_id": "066970",
+      "period": "2026-Q3",
+      "raw_value": "24476281326670",
+      "raw_unit": "KRW",
+      "scope": "공개 양극재 계약 합계·일부 계약 제외",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/001958/20261116004677/11013.htm",
       "status": "공시 확인",
       "notes": ""
     },
@@ -4445,6 +4555,16 @@
       "notes": "장비군(반도체·디스플레이 장비) 기말 수주잔고만 기재. 수시 공급되는 부품·COK는 제외."
     },
     {
+      "company_id": "089030",
+      "period": "2026-Q3",
+      "raw_value": "45444",
+      "raw_unit": "KRW_million",
+      "scope": "장비군(핸들러·디스플레이 장비) 수주잔고",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/000345/20261116000779/11013.htm",
+      "status": "공시 확인",
+      "notes": "장비군(반도체·디스플레이 장비) 기말 수주잔고만 기재. 수시 공급되는 부품·COK는 제외."
+    },
+    {
       "company_id": "089790",
       "period": "2020-Q1",
       "raw_value": "7600",
@@ -4705,6 +4825,16 @@
       "notes": "정정 공시가 있으면 정정 후(작성기준일 이후 수주분 제외) 금액."
     },
     {
+      "company_id": "089790",
+      "period": "2026-Q3",
+      "raw_value": "36911",
+      "raw_unit": "KRW_million",
+      "scope": "번인 소터 등 장비 수주상황 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/000124/20261116000227/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "092870",
       "period": "2023-Q1",
       "raw_value": "3.133E+4",
@@ -4821,6 +4951,16 @@
       "raw_unit": "KRW_million",
       "scope": "공시된 장비 공급계약 합계",
       "source": "https://kind.krx.co.kr/external/2026/08/14/001022/20260814003364/11012.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
+      "company_id": "092870",
+      "period": "2026-Q3",
+      "raw_value": "51731",
+      "raw_unit": "KRW_million",
+      "scope": "공시된 장비 공급계약 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/000761/20261113001590/11013.htm",
       "status": "공시 확인",
       "notes": ""
     },
@@ -5081,6 +5221,16 @@
       "raw_unit": "USD_thousand",
       "scope": "전력선·변압기·중전기 합계",
       "source": "https://kind.krx.co.kr/external/2026/08/11/000470/20260811001106/11012.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
+      "company_id": "103590",
+      "period": "2026-Q3",
+      "raw_value": "2253992",
+      "raw_unit": "USD_thousand",
+      "scope": "전력선·변압기·중전기 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/11/000330/20261111000726/11013.htm",
       "status": "공시 확인",
       "notes": ""
     },
@@ -5375,6 +5525,16 @@
       "notes": ""
     },
     {
+      "company_id": "131290",
+      "period": "2026-Q3",
+      "raw_value": "170083",
+      "raw_unit": "KRW_million",
+      "scope": "프로브카드·인터페이스보드·소켓·검사장비 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/001195/20261116002849/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "222080",
       "period": "2020-Q2",
       "raw_value": "228726204415",
@@ -5621,6 +5781,16 @@
       "raw_unit": "KRW",
       "scope": "전극공정 장비 등 기말 수주잔고(국내+국외)",
       "source": "https://kind.krx.co.kr/external/2026/08/18/000463/20260818001120/11012.htm",
+      "status": "공시 확인",
+      "notes": "국내+국외 기말 수주잔고"
+    },
+    {
+      "company_id": "222080",
+      "period": "2026-Q3",
+      "raw_value": "256303461599",
+      "raw_unit": "KRW",
+      "scope": "전극공정 장비 등 기말 수주잔고(국내+국외)",
+      "source": "https://kind.krx.co.kr/external/2026/11/12/000796/20261112001551/11013.htm",
       "status": "공시 확인",
       "notes": "국내+국외 기말 수주잔고"
     },
@@ -5885,6 +6055,16 @@
       "status": "공시 확인"
     },
     {
+      "company_id": "222800",
+      "period": "2026-Q3",
+      "raw_value": "480483",
+      "raw_unit": "USD_thousand",
+      "scope": "인쇄회로기판 공시 수주상황",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/001168/20261113002475/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "232140",
       "period": "2020-Q1",
       "raw_value": "0",
@@ -6085,6 +6265,16 @@
       "notes": ""
     },
     {
+      "company_id": "232140",
+      "period": "2026-Q3",
+      "raw_value": "337610",
+      "raw_unit": "KRW_million",
+      "scope": "공시된 메모리 테스터 등 공급계약 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/000854/20261113001811/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "253590",
       "period": "2021-Q2",
       "raw_value": "15109",
@@ -6231,6 +6421,16 @@
       "raw_unit": "USD_thousand",
       "scope": "외화(K$) 장비 계약 합계",
       "source": "https://kind.krx.co.kr/external/2026/08/14/000483/20260814001520/11012.htm",
+      "status": "공시 확인",
+      "notes": "외화(K$) 계약 합계. 원화 계약은 제외."
+    },
+    {
+      "company_id": "253590",
+      "period": "2026-Q3",
+      "raw_value": "8488",
+      "raw_unit": "USD_thousand",
+      "scope": "외화(K$) 장비 계약 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/000206/20261116000428/11013.htm",
       "status": "공시 확인",
       "notes": "외화(K$) 계약 합계. 원화 계약은 제외."
     },
@@ -6495,6 +6695,16 @@
       "notes": ""
     },
     {
+      "company_id": "259630",
+      "period": "2026-Q3",
+      "raw_value": "607",
+      "raw_unit": "KRW_100m",
+      "scope": "이차전지 조립장비 수주상황 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/001354/20261113002883/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "267260",
       "period": "2020-Q1",
       "raw_value": "2101915",
@@ -6751,6 +6961,16 @@
       "raw_unit": "KRW_million",
       "scope": "연결 전기전자 부문",
       "source": "https://kind.krx.co.kr/external/2026/08/14/002666/20260814009318/11012.htm",
+      "status": "공시 확인",
+      "notes": "회사가 추정한 예상 환율로 환산한 공시 금액입니다."
+    },
+    {
+      "company_id": "267260",
+      "period": "2026-Q3",
+      "raw_value": "11672760",
+      "raw_unit": "KRW_million",
+      "scope": "연결 전기전자 부문",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/001217/20261116002902/11013.htm",
       "status": "공시 확인",
       "notes": "회사가 추정한 예상 환율로 환산한 공시 금액입니다."
     },
@@ -7325,6 +7545,16 @@
       "notes": "건설 부문 제외. 보고기준일별 환율 환산으로 전기말 비교 수치와 차이가 날 수 있습니다."
     },
     {
+      "company_id": "298040",
+      "period": "2026-Q3",
+      "raw_value": "25415999",
+      "raw_unit": "KRW_million",
+      "scope": "중공업 부문·국내외 주요 종속회사 포함",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/001686/20261113003584/11013.htm",
+      "status": "공시 확인",
+      "notes": "건설 부문 제외. 보고기준일별 환율 환산으로 전기말 비교 수치와 차이가 날 수 있습니다."
+    },
+    {
       "company_id": "299030",
       "period": "2021-Q1",
       "raw_value": "79281",
@@ -7521,6 +7751,16 @@
       "raw_unit": "KRW_million",
       "scope": "이차전지 제조장비 수주상황 합계",
       "source": "https://kind.krx.co.kr/external/2026/08/14/002900/20260814010197/11012.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
+      "company_id": "299030",
+      "period": "2026-Q3",
+      "raw_value": "417443",
+      "raw_unit": "KRW_million",
+      "scope": "이차전지 제조장비 수주상황 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/001700/20261113003630/11013.htm",
       "status": "공시 확인",
       "notes": ""
     },
@@ -7775,6 +8015,16 @@
       "status": "공시 확인"
     },
     {
+      "company_id": "353200",
+      "period": "2026-Q3",
+      "raw_value": "4847",
+      "raw_unit": "KRW_100m",
+      "scope": "PCB 공시 수주상황",
+      "source": "https://kind.krx.co.kr/external/2026/11/13/001805/20261113003874/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "372170",
       "period": "2023-Q1",
       "raw_value": "336433",
@@ -7905,6 +8155,16 @@
       "notes": ""
     },
     {
+      "company_id": "372170",
+      "period": "2026-Q3",
+      "raw_value": "163377",
+      "raw_unit": "KRW_million",
+      "scope": "믹싱장비 및 시스템 수주상황 합계",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/001524/20261116003649/11013.htm",
+      "status": "공시 확인",
+      "notes": ""
+    },
+    {
       "company_id": "420770",
       "period": "2025-Q1",
       "raw_value": "33402",
@@ -7961,6 +8221,16 @@
       "raw_unit": "KRW_million",
       "scope": "반도체 기판 검사·수리장비",
       "source": "https://kind.krx.co.kr/external/2026/08/14/002653/20260814009273/11012.htm",
+      "status": "공시 확인",
+      "notes": "수주 현황 표(당기수주·납품액·수주잔고). 보고서 작성기준일까지 공시된 단일판매·공급계약을 포함합니다."
+    },
+    {
+      "company_id": "420770",
+      "period": "2026-Q3",
+      "raw_value": "166951",
+      "raw_unit": "KRW_million",
+      "scope": "반도체 기판 검사·수리장비",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/000938/20261116002271/11013.htm",
       "status": "공시 확인",
       "notes": "수주 현황 표(당기수주·납품액·수주잔고). 보고서 작성기준일까지 공시된 단일판매·공급계약을 포함합니다."
     },
@@ -8248,6 +8518,294 @@
       "metric": "backlog",
       "source": "https://kind.krx.co.kr/external/2021/05/17/002285/20210517005351/11013.htm",
       "reason": "non-number '-'"
+    },
+    {
+      "company_id": "LS-CABLE",
+      "period": "2026-Q3",
+      "source": "https://kind.krx.co.kr/external/2026/11/16/001106/20261116002649/11013.htm",
+      "reason": "전선 부문 행 없음"
+    },
+    {
+      "company_id": "007660",
+      "period": "2020-Q1",
+      "source": "https://kind.krx.co.kr/external/2020/05/18/000504/20200518001270/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2020-Q2",
+      "source": "https://kind.krx.co.kr/external/2020/08/14/001016/20200814002930/11012.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2020-Q3",
+      "source": "https://kind.krx.co.kr/external/2020/11/16/001733/20201116003891/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2020-Q4",
+      "source": "https://kind.krx.co.kr/external/2021/04/05/001063/20210405002370/11011.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2021-Q1",
+      "source": "https://kind.krx.co.kr/external/2021/05/17/002285/20210517005351/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "007660",
+      "period": "2021-Q2",
+      "source": "https://kind.krx.co.kr/external/2021/08/17/002515/20210817007743/11012.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "025560",
+      "period": "2021-Q1",
+      "source": "https://kind.krx.co.kr/external/2021/05/17/000236/20210517000505/11013.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "066970",
+      "period": "2020-Q1",
+      "source": "https://kind.krx.co.kr/external/2020/05/11/000174/20200511000333/11013.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "066970",
+      "period": "2020-Q2",
+      "source": "https://kind.krx.co.kr/external/2020/08/14/002465/20200814007424/11012.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "066970",
+      "period": "2020-Q3",
+      "source": "https://kind.krx.co.kr/external/2020/11/13/000991/20201113002054/11013.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "066970",
+      "period": "2020-Q4",
+      "source": "https://kind.krx.co.kr/external/2021/03/09/000618/20210309001737/11011.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "066970",
+      "period": "2021-Q1",
+      "source": "https://kind.krx.co.kr/external/2021/05/14/001389/20210514002797/11013.htm",
+      "reason": "2020~2021-Q1 표는 기간 매출 실적으로 계약 잔고 표가 아님"
+    },
+    {
+      "company_id": "086390",
+      "period": "2023-Q4",
+      "source": "https://kind.krx.co.kr/external/2024/03/15/000610/20240315002258/11011.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "086390",
+      "period": "2024-Q1",
+      "source": "https://kind.krx.co.kr/external/2024/05/17/000137/20240517000317/11013.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "086390",
+      "period": "2026-Q3",
+      "source": "https://kind.krx.co.kr/external/2026/11/12/000443/20261112000896/11013.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "092870",
+      "period": "2022-Q4",
+      "source": "https://kind.krx.co.kr/external/2023/03/20/001455/20230320006238/11011.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "092870",
+      "period": "2024-Q3",
+      "source": "https://kind.krx.co.kr/external/2024/11/14/001769/20241114003903/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "092870",
+      "period": "2024-Q4",
+      "source": "https://kind.krx.co.kr/external/2025/03/17/001315/20250317005541/11011.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "131290",
+      "period": "2024-Q1",
+      "source": "https://kind.krx.co.kr/external/2024/05/16/000969/20240516002282/11013.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "232140",
+      "period": "2024-Q4",
+      "source": "https://kind.krx.co.kr/external/2025/03/18/001926/20250318009061/11011.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2025-Q1",
+      "source": "https://kind.krx.co.kr/external/2025/05/14/000867/20250514001856/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2025-Q2",
+      "source": "https://kind.krx.co.kr/external/2025/08/14/001545/20250814004626/11012.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2025-Q3",
+      "source": "https://kind.krx.co.kr/external/2025/11/14/001768/20251114003968/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2025-Q4",
+      "source": "https://kind.krx.co.kr/external/2026/03/18/001768/20260318008103/11011.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "232140",
+      "period": "2026-Q1",
+      "source": "https://kind.krx.co.kr/external/2026/05/15/002024/20260515004490/11013.htm",
+      "reason": "balance not disclosed ('-')"
+    },
+    {
+      "company_id": "253590",
+      "period": "2021-Q3",
+      "source": "https://kind.krx.co.kr/external/2021/11/15/001369/20211115002840/11013.htm",
+      "reason": "USD 합계 산식 불일치"
+    },
+    {
+      "company_id": "253590",
+      "period": "2021-Q4",
+      "source": "https://kind.krx.co.kr/external/2022/08/03/000371/20220803000946/11011.htm",
+      "reason": "USD 합계 산식 불일치"
+    },
+    {
+      "company_id": "253590",
+      "period": "2022-Q2",
+      "source": "https://kind.krx.co.kr/external/2022/08/12/000501/20220812001290/11012.htm",
+      "reason": "USD 합계 없음"
+    },
+    {
+      "company_id": "253590",
+      "period": "2022-Q3",
+      "source": "https://kind.krx.co.kr/external/2022/11/14/000259/20221114000534/11013.htm",
+      "reason": "USD 합계 없음"
+    },
+    {
+      "company_id": "253590",
+      "period": "2024-Q3",
+      "source": "https://kind.krx.co.kr/external/2024/11/14/000522/20241114001065/11013.htm",
+      "reason": "USD 합계 없음"
+    },
+    {
+      "company_id": "277880",
+      "period": "2025-Q1",
+      "source": "https://kind.krx.co.kr/external/2025/05/15/000477/20250515001081/11013.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "277880",
+      "period": "2026-Q1",
+      "source": "https://kind.krx.co.kr/external/2026/05/12/000516/20260512001211/11013.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "277880",
+      "period": "2026-Q2",
+      "source": "https://kind.krx.co.kr/external/2026/08/14/001253/20260814004156/11012.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "277880",
+      "period": "2026-Q3",
+      "source": "https://kind.krx.co.kr/external/2026/12/15/000732/20261215001586/11013.htm",
+      "reason": "no total row"
+    },
+    {
+      "company_id": "290670",
+      "period": "2022-Q2",
+      "source": "https://kind.krx.co.kr/external/2022/08/16/000795/20220816002543/11012.htm",
+      "reason": "unit not found"
+    },
+    {
+      "company_id": "299030",
+      "period": "2020-Q4",
+      "source": "https://kind.krx.co.kr/external/2021/03/31/001340/20210331003231/11011.htm",
+      "reason": "수주총액−기납품액 ≠ 잔고"
+    },
+    {
+      "company_id": "299030",
+      "period": "2021-Q3",
+      "source": "https://kind.krx.co.kr/external/2021/11/15/000342/20211115000682/11013.htm",
+      "reason": "unexpected total row width 5"
+    },
+    {
+      "company_id": "372170",
+      "period": "2022-Q4",
+      "source": "https://kind.krx.co.kr/external/2023/12/15/000846/20231215001205/11011.htm",
+      "reason": "unexpected total row width 8"
+    },
+    {
+      "company_id": "372170",
+      "period": "2023-Q4",
+      "source": "https://kind.krx.co.kr/external/2024/03/21/000277/20240321001432/11011.htm",
+      "reason": "unexpected total row width 8"
+    },
+    {
+      "company_id": "003670",
+      "period": "2020-Q1",
+      "source": "https://kind.krx.co.kr/external/2020/05/15/002626/20200515005907/11013.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2020-Q2",
+      "source": "https://kind.krx.co.kr/external/2020/08/13/000588/20200813001666/11012.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2020-Q3",
+      "source": "https://kind.krx.co.kr/external/2020/11/13/000734/20201113001586/11013.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2020-Q4",
+      "source": "https://kind.krx.co.kr/external/2021/05/12/000549/20210512001288/11011.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2021-Q1",
+      "source": "https://kind.krx.co.kr/external/2021/05/14/001319/20210514002625/11013.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2021-Q2",
+      "source": "https://kind.krx.co.kr/external/2021/08/13/000483/20210813001384/11012.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2021-Q3",
+      "source": "https://kind.krx.co.kr/external/2021/11/15/000584/20211115001194/11013.htm",
+      "reason": "수주잔고 총액 문구 없음"
+    },
+    {
+      "company_id": "003670",
+      "period": "2021-Q4",
+      "source": "https://kind.krx.co.kr/external/2022/03/11/001533/20220311003400/11011.htm",
+      "reason": "수주잔고 총액 문구 없음"
     }
   ]
 }
