@@ -45,9 +45,9 @@ jobs:
           for d in 0 1 2 3 4 5 6 7; do
             day=$(TZ=Asia/Seoul date -d "today +$d day" +%Y-%m-%d); dow=$(TZ=Asia/Seoul date -d "$day" +%u); dom=$(TZ=Asia/Seoul date -d "$day" +%d)
             if [ "$dow" -le 5 ]; then
-              sed 's/^ *//' /tmp/plan | while read -r hm ws; do [ -n "$hm" ] && echo "$(TZ=Asia/Seoul date -d "$day $hm" +%s) $ws"; done >> /tmp/cand
+              sed 's/^ *//' /tmp/plan | while read -r hm ws; do if [ -n "$hm" ]; then echo "$(TZ=Asia/Seoul date -d "$day $hm" +%s) $ws"; fi; done >> /tmp/cand
             fi
-            sed 's/^ *//' /tmp/mplan | while read -r dd hm ws; do [ "$dd" = "$dom" ] && echo "$(TZ=Asia/Seoul date -d "$day $hm" +%s) $ws"; done >> /tmp/cand
+            sed 's/^ *//' /tmp/mplan | while read -r dd hm ws; do if [ "$dd" = "$dom" ]; then echo "$(TZ=Asia/Seoul date -d "$day $hm" +%s) $ws"; fi; done >> /tmp/cand
           done
           read -r best bestw < <(sort -n /tmp/cand | awk -v n=$((now + 30)) '$1 > n' | head -1)
           wait=$((best - now)); echo "next slot $(TZ=Asia/Seoul date -d @$best '+%F %H:%M KST') in ${wait}s: $bestw"
