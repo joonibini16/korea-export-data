@@ -114,21 +114,29 @@ def kofia(fails):
     end = datetime.now(KST).strftime('%Y%m%d')
     path = Path('kofia_daily.csv')
     by = {r['date']: {k: v for k, v in r.items() if k != 'date' and v != ''} for r in csv.DictReader(path.open(encoding='utf-8'))} if path.exists() else {}
+    # 기존 자료가 있으면 마지막 날짜의 직전 분기부터만 다시 받습니다(전 기간 96회 요청이 느려져 작업 시간 초과 — 2026-11-27~12-17 갱신 중단 원인).
+    start = (max(by) if by else '2015-01-01').replace('-', '')
+    start = f'{int(start[:4]) - (1 if int(start[4:6]) <= 3 else 0)}{((int(start[4:6]) - 1) // 3 * 3 - 3) % 12 + 1:02d}01' if by else '20150101'
+    t0 = time.time()
     for obj, cols in KOFIA.items():
         # 응답이 약 32KB에서 잘리는 경우가 있어 분기 단위로 나눠 받습니다.
-        for y in range(2015, int(end[:4]) + 1):
+        for y in range(int(start[:4]), int(end[:4]) + 1):
           for q0, q1 in (('0101', '0331'), ('0401', '0630'), ('0701', '0930'), ('1001', '1231')):
             if f'{y}{q0}' > end: break
+            if f'{y}{q1}' < start: continue
+            if time.time() - t0 > 420:
+                fails.append(dict(id=f'KOFIA {obj[-6:]} {y}{q0}', error='time budget exceeded')); continue
             body = json.dumps({'dmSearch': {'tmpV40': '1000000', 'tmpV41': '1', 'tmpV1': 'D', 'tmpV45': f'{y}{q0}', 'tmpV46': min(f'{y}{q1}', end), 'OBJ_NM': obj}}).encode()
             req = urllib.request.Request(KOFIA_URL, data=body, headers={'Content-Type': 'application/json', **UA})
             rows = None
             for a in range(4):
                 try:
-                    with urllib.request.urlopen(req, timeout=60) as r:
+                    with urllib.request.urlopen(req, timeout=40) as r:
                         rows = json.loads(r.read().decode('utf-8')).get('ds1') or []
                     break
                 except Exception as e:
-                    if a == 3: fails.append(dict(id=f'KOFIA {obj[-6:]} {y}{q0}', error=str(e)[:100]))  # 그 해는 기존 값 유지
+                    if a == 2: fails.append(dict(id=f'KOFIA {obj[-6:]} {y}{q0}', error=str(e)[:100]))  # 그 분기는 기존 값 유지
+                    if a == 2: break
                     time.sleep(4)
             rows = rows or []
             for x in rows:
@@ -164,7 +172,7 @@ def main():
     # FRED는 동시 요청에 느려지므로 순차·짧은 제한시간·전체 예산(12분)으로 받고, 못 받은 시리즈는 기존 값을 유지합니다.
     t0 = time.time()
     for sid in FRED:
-        if time.time() - t0 > 720:
+        if time.time() - t0 > 480:
             fails.append(dict(id=sid, error='time budget exceeded')); continue
         F += _safe(fred, sid, fails)
         time.sleep(0.5)
