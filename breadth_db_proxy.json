@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T06:22:26+09:00",
+ "updated_at": "2026-12-17T12:40:52+09:00",
  "method": "추정: 60일 종가 신고가 수−신저가 수; HLI=신고가 수/(신고가 수+신저가 수)*100; 당일 거래량 0 제외",
  "verified_db_method": false,
  "markets": {
@@ -480,7 +480,7 @@
     "nh60": 25,
     "nl60": 14,
     "breadth60": 11,
-    "breadth5sma": 1.2,
+    "breadth5sma": null,
     "hli": 64.1,
     "hli10sma": null
    },
@@ -532,7 +532,7 @@
     "breadth60": -171,
     "breadth5sma": -74.0,
     "hli": 7.04,
-    "hli10sma": 37.65
+    "hli10sma": null
    },
    {
     "date": "2024-09-09",
@@ -6043,6 +6043,16 @@
     "breadth5sma": 4.8,
     "hli": 28.3,
     "hli10sma": 62.99
+   },
+   {
+    "date": "2026-12-17",
+    "n": 801,
+    "nh60": 16,
+    "nl60": 51,
+    "breadth60": -35,
+    "breadth5sma": -9.2,
+    "hli": 23.88,
+    "hli10sma": 57.04
    }
   ],
   "KOSDAQ": [
@@ -6522,7 +6532,7 @@
     "nh60": 22,
     "nl60": 44,
     "breadth60": -22,
-    "breadth5sma": -59.4,
+    "breadth5sma": null,
     "hli": 33.33,
     "hli10sma": null
    },
@@ -6574,7 +6584,7 @@
     "breadth60": -465,
     "breadth5sma": -238.6,
     "hli": 2.06,
-    "hli10sma": 15.61
+    "hli10sma": null
    },
    {
     "date": "2024-09-09",
@@ -12079,12 +12089,22 @@
    {
     "date": "2026-12-16",
     "n": 1655,
-    "nh60": 58,
+    "nh60": 57,
     "nl60": 52,
-    "breadth60": 6,
-    "breadth5sma": 38.0,
-    "hli": 52.73,
-    "hli10sma": 68.58
+    "breadth60": 5,
+    "breadth5sma": 37.8,
+    "hli": 52.29,
+    "hli10sma": 68.54
+   },
+   {
+    "date": "2026-12-17",
+    "n": 1656,
+    "nh60": 60,
+    "nl60": 75,
+    "breadth60": -15,
+    "breadth5sma": 21.0,
+    "hli": 44.44,
+    "hli10sma": 64.09
    }
   ]
  },
