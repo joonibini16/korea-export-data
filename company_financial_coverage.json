@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-10-15",
+  "reviewed_at": "2026-12-17",
   "start_period": "2020-Q1",
   "end_period": "2026-Q2",
   "companies": [
@@ -463,6 +463,23 @@
         "2026-Q2"
       ],
       "status": "not_collected"
+    },
+    {
+      "company_id": "000500",
+      "name": "가온전선",
+      "expected_quarters": 26,
+      "complete_quarters": 19,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
     },
     {
       "company_id": "373220",
@@ -1411,7 +1428,7 @@
       "company_id": "033790",
       "name": "피노",
       "expected_quarters": 26,
-      "complete_quarters": 18,
+      "complete_quarters": 19,
       "not_applicable_periods": [],
       "missing_periods": [
         "2023-Q3",
@@ -1420,7 +1437,6 @@
         "2024-Q2",
         "2024-Q3",
         "2024-Q4",
-        "2025-Q3",
         "2025-Q4"
       ],
       "status": "incomplete"
@@ -1443,7 +1459,7 @@
       "company_id": "450080",
       "name": "에코프로머티",
       "expected_quarters": 26,
-      "complete_quarters": 4,
+      "complete_quarters": 5,
       "not_applicable_periods": [],
       "missing_periods": [
         "2020-Q1",
@@ -1466,7 +1482,6 @@
         "2024-Q2",
         "2024-Q3",
         "2024-Q4",
-        "2025-Q3",
         "2025-Q4"
       ],
       "status": "incomplete"
@@ -1794,7 +1809,7 @@
       "company_id": "011790",
       "name": "SKC",
       "expected_quarters": 26,
-      "complete_quarters": 14,
+      "complete_quarters": 18,
       "not_applicable_periods": [],
       "missing_periods": [
         "2021-Q1",
@@ -1804,11 +1819,7 @@
         "2022-Q1",
         "2022-Q2",
         "2022-Q3",
-        "2022-Q4",
-        "2025-Q1",
-        "2025-Q2",
-        "2025-Q3",
-        "2025-Q4"
+        "2022-Q4"
       ],
       "status": "incomplete"
     },
@@ -1820,14 +1831,1571 @@
       "not_applicable_periods": [],
       "missing_periods": [],
       "status": "complete"
+    },
+    {
+      "company_id": "000990",
+      "name": "DB하이텍",
+      "expected_quarters": 26,
+      "complete_quarters": 24,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "034220",
+      "name": "LG디스플레이",
+      "expected_quarters": 26,
+      "complete_quarters": 15,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "SAMSUNG-DISPLAY",
+      "name": "삼성디스플레이",
+      "expected_quarters": 26,
+      "complete_quarters": 0,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "not_collected"
+    },
+    {
+      "company_id": "066570",
+      "name": "LG전자",
+      "expected_quarters": 26,
+      "complete_quarters": 22,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "000150",
+      "name": "두산",
+      "expected_quarters": 26,
+      "complete_quarters": 14,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "080220",
+      "name": "제주반도체",
+      "expected_quarters": 26,
+      "complete_quarters": 25,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "183300",
+      "name": "코미코",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "240810",
+      "name": "원익IPS",
+      "expected_quarters": 26,
+      "complete_quarters": 18,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2023-Q4",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "036930",
+      "name": "주성엔지니어링",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "084370",
+      "name": "유진테크",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "098460",
+      "name": "고영",
+      "expected_quarters": 26,
+      "complete_quarters": 23,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "348210",
+      "name": "넥스틴",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "319660",
+      "name": "피에스케이",
+      "expected_quarters": 26,
+      "complete_quarters": 10,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "077360",
+      "name": "덕산하이메탈",
+      "expected_quarters": 26,
+      "complete_quarters": 18,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "005290",
+      "name": "동진쎄미켐",
+      "expected_quarters": 26,
+      "complete_quarters": 19,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "260970",
+      "name": "에스앤디",
+      "expected_quarters": 26,
+      "complete_quarters": 0,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "not_collected"
+    },
+    {
+      "company_id": "101160",
+      "name": "월덱스",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "101490",
+      "name": "에스앤에스텍",
+      "expected_quarters": 26,
+      "complete_quarters": 21,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "214450",
+      "name": "파마리서치",
+      "expected_quarters": 26,
+      "complete_quarters": 20,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "214150",
+      "name": "클래시스",
+      "expected_quarters": 26,
+      "complete_quarters": 20,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "336570",
+      "name": "원텍",
+      "expected_quarters": 26,
+      "complete_quarters": 21,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "062040",
+      "name": "산일전기",
+      "expected_quarters": 26,
+      "complete_quarters": 6,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q4",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "033100",
+      "name": "제룡전기",
+      "expected_quarters": 26,
+      "complete_quarters": 0,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "not_collected"
+    },
+    {
+      "company_id": "012450",
+      "name": "한화에어로스페이스",
+      "expected_quarters": 26,
+      "complete_quarters": 10,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "064350",
+      "name": "현대로템",
+      "expected_quarters": 26,
+      "complete_quarters": 9,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "483650",
+      "name": "달바글로벌",
+      "expected_quarters": 26,
+      "complete_quarters": 10,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "047810",
+      "name": "한국항공우주",
+      "expected_quarters": 26,
+      "complete_quarters": 15,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "475960",
+      "name": "토모큐브",
+      "expected_quarters": 26,
+      "complete_quarters": 10,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "082740",
+      "name": "한화엔진",
+      "expected_quarters": 26,
+      "complete_quarters": 16,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "071970",
+      "name": "HD현대마린엔진",
+      "expected_quarters": 26,
+      "complete_quarters": 19,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "267270",
+      "name": "HD건설기계",
+      "expected_quarters": 26,
+      "complete_quarters": 20,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "083650",
+      "name": "비에이치아이",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "100840",
+      "name": "SNT에너지",
+      "expected_quarters": 26,
+      "complete_quarters": 11,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "340570",
+      "name": "티앤엘",
+      "expected_quarters": 26,
+      "complete_quarters": 0,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "not_collected"
+    },
+    {
+      "company_id": "068270",
+      "name": "셀트리온",
+      "expected_quarters": 26,
+      "complete_quarters": 11,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "207940",
+      "name": "삼성바이오로직스",
+      "expected_quarters": 26,
+      "complete_quarters": 22,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "043150",
+      "name": "바텍",
+      "expected_quarters": 26,
+      "complete_quarters": 20,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "228670",
+      "name": "레이",
+      "expected_quarters": 26,
+      "complete_quarters": 22,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "194700",
+      "name": "노바렉스",
+      "expected_quarters": 26,
+      "complete_quarters": 24,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "145720",
+      "name": "덴티움",
+      "expected_quarters": 26,
+      "complete_quarters": 19,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "039840",
+      "name": "디오",
+      "expected_quarters": 26,
+      "complete_quarters": 0,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "not_collected"
+    },
+    {
+      "company_id": "261200",
+      "name": "덴티스",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "200670",
+      "name": "휴메딕스",
+      "expected_quarters": 26,
+      "complete_quarters": 8,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "240550",
+      "name": "동방메디컬",
+      "expected_quarters": 26,
+      "complete_quarters": 10,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "257720",
+      "name": "실리콘투",
+      "expected_quarters": 26,
+      "complete_quarters": 0,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "not_collected"
+    },
+    {
+      "company_id": "352480",
+      "name": "씨앤씨인터내셔널",
+      "expected_quarters": 26,
+      "complete_quarters": 23,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "114840",
+      "name": "아이패밀리에스씨",
+      "expected_quarters": 26,
+      "complete_quarters": 14,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "226400",
+      "name": "오스테오닉",
+      "expected_quarters": 26,
+      "complete_quarters": 22,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "149980",
+      "name": "하이로닉",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "009450",
+      "name": "경동나비엔",
+      "expected_quarters": 26,
+      "complete_quarters": 0,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "not_collected"
+    },
+    {
+      "company_id": "033240",
+      "name": "자화전자",
+      "expected_quarters": 26,
+      "complete_quarters": 19,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "213420",
+      "name": "덕산네오룩스",
+      "expected_quarters": 26,
+      "complete_quarters": 22,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "054950",
+      "name": "제이브이엠",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "103840",
+      "name": "우양",
+      "expected_quarters": 26,
+      "complete_quarters": 0,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "not_collected"
+    },
+    {
+      "company_id": "189300",
+      "name": "인텔리안테크",
+      "expected_quarters": 26,
+      "complete_quarters": 23,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "216080",
+      "name": "제테마",
+      "expected_quarters": 26,
+      "complete_quarters": 17,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "025540",
+      "name": "한국단자",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "083310",
+      "name": "엘오티베큠",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "099190",
+      "name": "아이센스",
+      "expected_quarters": 26,
+      "complete_quarters": 20,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "206640",
+      "name": "바디텍메드",
+      "expected_quarters": 26,
+      "complete_quarters": 23,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "140860",
+      "name": "파크시스템스",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "156100",
+      "name": "엘앤케이바이오",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "059210",
+      "name": "메타바이오메드",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "214370",
+      "name": "케어젠",
+      "expected_quarters": 26,
+      "complete_quarters": 23,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "052330",
+      "name": "코텍",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "051360",
+      "name": "토비스",
+      "expected_quarters": 26,
+      "complete_quarters": 23,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "210540",
+      "name": "디와이파워",
+      "expected_quarters": 26,
+      "complete_quarters": 2,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "119610",
+      "name": "인터로조",
+      "expected_quarters": 26,
+      "complete_quarters": 24,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q4",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "010170",
+      "name": "대한광통신",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "002710",
+      "name": "TCC스틸",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "019210",
+      "name": "와이지-원",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "100120",
+      "name": "뷰웍스",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "230240",
+      "name": "에치에프알",
+      "expected_quarters": 26,
+      "complete_quarters": 23,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "001530",
+      "name": "DI동일",
+      "expected_quarters": 26,
+      "complete_quarters": 20,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "014820",
+      "name": "동원시스템즈",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "108320",
+      "name": "LX세미콘",
+      "expected_quarters": 26,
+      "complete_quarters": 23,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "003720",
+      "name": "삼영",
+      "expected_quarters": 26,
+      "complete_quarters": 2,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "014830",
+      "name": "유니드",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "273640",
+      "name": "와이엠텍",
+      "expected_quarters": 26,
+      "complete_quarters": 5,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "015230",
+      "name": "대창단조",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "065510",
+      "name": "휴비츠",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "005010",
+      "name": "휴스틸",
+      "expected_quarters": 26,
+      "complete_quarters": 20,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "093190",
+      "name": "빅솔론",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "058610",
+      "name": "에스피지",
+      "expected_quarters": 26,
+      "complete_quarters": 11,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2020-Q1",
+        "2020-Q2",
+        "2020-Q3",
+        "2020-Q4",
+        "2021-Q1",
+        "2021-Q2",
+        "2021-Q3",
+        "2021-Q4",
+        "2022-Q1",
+        "2022-Q2",
+        "2023-Q1",
+        "2023-Q2",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "000490",
+      "name": "대동",
+      "expected_quarters": 26,
+      "complete_quarters": 18,
+      "not_applicable_periods": [],
+      "missing_periods": [
+        "2021-Q4",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "company_id": "002900",
+      "name": "TYM",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
+    },
+    {
+      "company_id": "122310",
+      "name": "제노레이",
+      "expected_quarters": 26,
+      "complete_quarters": 26,
+      "not_applicable_periods": [],
+      "missing_periods": [],
+      "status": "complete"
     }
   ],
   "validation_issues": [
+    {
+      "company_id": "080220",
+      "basis": "연결",
+      "year": 2020,
+      "error": "negative Q4"
+    },
+    {
+      "company_id": "014830",
+      "basis": "별도",
+      "year": 2021,
+      "error": "negative Q4"
+    },
     {
       "company_id": "446540",
       "basis": "별도",
       "year": 2023,
       "error": "negative Q4"
+    },
+    {
+      "company_id": "000150",
+      "basis": "연결",
+      "year": 2020,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "077360",
+      "basis": "연결",
+      "year": 2020,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "064350",
+      "basis": "별도",
+      "year": 2020,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "267270",
+      "basis": "별도",
+      "year": 2020,
+      "error": "Q1–Q3 differs from YTD; review restatement"
     },
     {
       "company_id": "066970",
@@ -1872,6 +3440,42 @@
       "error": "Q1–Q3 differs from YTD; review restatement"
     },
     {
+      "company_id": "000150",
+      "basis": "연결",
+      "year": 2021,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "012450",
+      "basis": "연결",
+      "year": 2021,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "267270",
+      "basis": "별도",
+      "year": 2021,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "068270",
+      "basis": "연결",
+      "year": 2021,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "228670",
+      "basis": "연결",
+      "year": 2021,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "019210",
+      "basis": "별도",
+      "year": 2021,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
       "company_id": "103590",
       "basis": "연결",
       "year": 2022,
@@ -1904,6 +3508,48 @@
     {
       "company_id": "011790",
       "basis": "연결",
+      "year": 2022,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "077360",
+      "basis": "연결",
+      "year": 2022,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "012450",
+      "basis": "연결",
+      "year": 2022,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "012450",
+      "basis": "별도",
+      "year": 2022,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "064350",
+      "basis": "연결",
+      "year": 2022,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "082740",
+      "basis": "별도",
+      "year": 2022,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "071970",
+      "basis": "연결",
+      "year": 2022,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "267270",
+      "basis": "별도",
       "year": 2022,
       "error": "Q1–Q3 differs from YTD; review restatement"
     },
@@ -1951,6 +3597,48 @@
     },
     {
       "company_id": "137400",
+      "basis": "별도",
+      "year": 2023,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "066570",
+      "basis": "연결",
+      "year": 2023,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "066570",
+      "basis": "별도",
+      "year": 2023,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "012450",
+      "basis": "연결",
+      "year": 2023,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "064350",
+      "basis": "연결",
+      "year": 2023,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "064350",
+      "basis": "별도",
+      "year": 2023,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "267270",
+      "basis": "별도",
+      "year": 2023,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "213420",
       "basis": "별도",
       "year": 2023,
       "error": "Q1–Q3 differs from YTD; review restatement"
@@ -2022,6 +3710,18 @@
       "error": "Q1–Q3 differs from YTD; review restatement"
     },
     {
+      "company_id": "012450",
+      "basis": "별도",
+      "year": 2024,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "025540",
+      "basis": "별도",
+      "year": 2024,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
       "company_id": "011070",
       "basis": "연결",
       "year": 2025,
@@ -2029,6 +3729,18 @@
     },
     {
       "company_id": "011070",
+      "basis": "별도",
+      "year": 2025,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "267260",
+      "basis": "연결",
+      "year": 2025,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "267260",
       "basis": "별도",
       "year": 2025,
       "error": "Q1–Q3 differs from YTD; review restatement"
@@ -2076,9 +3788,93 @@
       "error": "Q1–Q3 differs from YTD; review restatement"
     },
     {
-      "company_id": "011790",
+      "company_id": "000150",
       "basis": "연결",
       "year": 2025,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "101490",
+      "basis": "연결",
+      "year": 2025,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "012450",
+      "basis": "연결",
+      "year": 2025,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "267270",
+      "basis": "연결",
+      "year": 2025,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "207940",
+      "basis": "연결",
+      "year": 2025,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "025540",
+      "basis": "별도",
+      "year": 2025,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "011070",
+      "basis": "연결",
+      "year": 2026,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "011070",
+      "basis": "별도",
+      "year": 2026,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "267260",
+      "basis": "연결",
+      "year": 2026,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "267260",
+      "basis": "별도",
+      "year": 2026,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "086390",
+      "basis": "연결",
+      "year": 2026,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "253590",
+      "basis": "별도",
+      "year": 2026,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "222080",
+      "basis": "별도",
+      "year": 2026,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "000990",
+      "basis": "연결",
+      "year": 2026,
+      "error": "Q1–Q3 differs from YTD; review restatement"
+    },
+    {
+      "company_id": "000150",
+      "basis": "별도",
+      "year": 2026,
       "error": "Q1–Q3 differs from YTD; review restatement"
     }
   ]
