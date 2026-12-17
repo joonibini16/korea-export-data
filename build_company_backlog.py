@@ -10,7 +10,10 @@ CONVERT={'KRW':('KRW_100m','억원',Decimal('0.00000001')),'KRW_thousand':('KRW_
 def build():
  source=json.loads((ROOT/'company_backlog_sources.json').read_text())
  ids={c['id'] for c in json.loads((ROOT/'company_watchlist.json').read_text())['companies']}
- reviews=source['companies'];assert len(reviews)==len(ids) and {r['company_id'] for r in reviews}==ids,'Coverage must include every company exactly once'
+ W={c['id']:c['name'] for c in json.loads((ROOT/'company_watchlist.json').read_text())['companies']}
+ reviews=source['companies'];rid=[r['company_id'] for r in reviews];assert len(rid)==len(set(rid)) and set(rid)<=ids,'Coverage must include every company at most once'
+ # 관리 목록에 새로 추가돼 아직 공시 검토를 하지 않은 업체는 '검토 대기'로 둔다(2026-12 관리업체 100→188개 확대 후 빌드 중단 수정).
+ source['companies']=reviews+[dict(company_id=c,status='pending_review',label='검토 대기',reason='관리업체에 새로 추가돼 아직 정기보고서 수주잔고 검토 전입니다.',source='',reviewed_period='',name=W[c]) for c in sorted(ids-set(rid))]
  rows=[];seen=set();scopes={}
  for r in source['observations']:
   cid,p=r['company_id'],r['period'];assert cid in ids and re.fullmatch(r'\d{4}-Q[1-4]',p)
