@@ -176,7 +176,7 @@ def main():
      if ('USD' in old['raw_unit'])==('USD' in unit):
       observations[key]=dict(company_id=cid,period=r['period'],raw_value=str(value),raw_unit=unit,scope=scopes[cid],source=r['url'],status='공시 확인',notes='공시 수주상황의 명시적 잔고 금액 · 품목별 합계 대조')
    print(r['company_id'],r['period'],'statements',len(r['financial']),flush=True)
- history.update(reviewed_at=datetime.date.today().isoformat(),reports=list(report_map.values()),extraction_errors=issues)
+ history.update(end_period=max(history.get('end_period','2020-Q1'),END_Q),reviewed_at=datetime.date.today().isoformat(),reports=list(report_map.values()),extraction_errors=issues)
  backlog.update(reviewed_at=history['reviewed_at'],start_period='2020-Q1',end_period=END_Q,observations=list(observations.values()),history_issues=[x for x in issues if x['metric']=='backlog'])
  for path,data in [(history_path,history),(backlog_path,backlog),(ROOT/'company_history_collection_status.json',dict(updated_at=history['reviewed_at'],start_period='2020-Q1',end_period=END_Q,reports_reviewed=reviewed,failures=failures,issues=issues))]:
   tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n');os.replace(tmp,path)
