@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-18T07:07:13+00:00",
+ "updated": "2026-12-18T14:27:11+00:00",
  "bonds": {
   "CRWV": {
    "cusip": "U2069EAA8",
-   "n": 373,
+   "n": 374,
    "first": "2025-05-22",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "sample": {
     "cusip": "U2069EAA8",
-    "tradeDate": "2026-12-16",
+    "tradeDate": "2026-12-17",
     "lastSaleYield": null,
     "productType": "CA",
-    "lastSalePrice": 83.55
+    "lastSalePrice": 85.28
    }
   },
   "ORCL": {
    "cusip": "68389XCJ2",
-   "n": 1010,
+   "n": 1011,
    "first": "2022-11-07",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "sample": {
     "cusip": "68389XCJ2",
-    "tradeDate": "2026-12-16",
-    "lastSaleYield": 8.47,
+    "tradeDate": "2026-12-17",
+    "lastSaleYield": 8.3,
     "productType": "CA",
-    "lastSalePrice": 89.822
+    "lastSalePrice": 90.57
    }
   },
   "META": {
    "cusip": "30303M8H8",
-   "n": 973,
+   "n": 974,
    "first": "2023-01-03",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "sample": {
     "cusip": "30303M8H8",
-    "tradeDate": "2026-12-16",
-    "lastSaleYield": 5.67,
+    "tradeDate": "2026-12-17",
+    "lastSaleYield": 5.74,
     "productType": "CA",
-    "lastSalePrice": 91.28
+    "lastSalePrice": 90.963
    }
   },
   "AMZN": {
    "cusip": "023135BZ8",
-   "n": 1228,
+   "n": 1229,
    "first": "2021-12-20",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "sample": {
     "cusip": "023135BZ8",
-    "tradeDate": "2026-12-16",
-    "lastSaleYield": 5.36,
+    "tradeDate": "2026-12-17",
+    "lastSaleYield": 5.4,
     "productType": "CA",
-    "lastSalePrice": 87.338
+    "lastSalePrice": 87.2
    }
   },
   "NVDA": {
    "cusip": "67066GAF1",
-   "n": 1230,
+   "n": 1231,
    "first": "2021-12-20",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "sample": {
     "cusip": "67066GAF1",
-    "tradeDate": "2026-12-16",
-    "lastSaleYield": 5.44,
+    "tradeDate": "2026-12-17",
+    "lastSaleYield": 5.47,
     "productType": "CA",
-    "lastSalePrice": 92.289
+    "lastSalePrice": 92.191
    }
   },
   "GOOGL": {
    "cusip": "02079KAD9",
-   "n": 1231,
+   "n": 1232,
    "first": "2021-12-20",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "sample": {
     "cusip": "02079KAD9",
-    "tradeDate": "2026-12-16",
-    "lastSaleYield": 5.08,
+    "tradeDate": "2026-12-17",
+    "lastSaleYield": 5.12,
     "productType": "CA",
-    "lastSalePrice": 86.829
+    "lastSalePrice": 86.737
    }
   },
   "MSFT": {
    "cusip": "594918BC7",
-   "n": 1222,
+   "n": 1223,
    "first": "2021-12-20",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "sample": {
     "cusip": "594918BC7",
-    "tradeDate": "2026-12-16",
-    "lastSaleYield": 5.12,
+    "tradeDate": "2026-12-17",
+    "lastSaleYield": 5.15,
     "productType": "CA",
-    "lastSalePrice": 89.289
+    "lastSalePrice": 89.07
    }
   },
   "AAPL": {
    "cusip": "037833EP1",
-   "n": 1076,
+   "n": 1077,
    "first": "2022-08-01",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "sample": {
     "cusip": "037833EP1",
-    "tradeDate": "2026-12-16",
-    "lastSaleYield": 5.01,
+    "tradeDate": "2026-12-17",
+    "lastSaleYield": 5.06,
     "productType": "CA",
-    "lastSalePrice": 91.921
+    "lastSalePrice": 91.665
    }
   },
   "AVGO": {
    "cusip": "11135FCW9",
-   "n": 308,
+   "n": 309,
    "first": "2025-09-22",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "sample": {
     "cusip": "11135FCW9",
-    "tradeDate": "2026-12-16",
-    "lastSaleYield": 5.32,
+    "tradeDate": "2026-12-17",
+    "lastSaleYield": 5.74,
     "productType": "CA",
-    "lastSalePrice": 96.137
+    "lastSalePrice": 94.771
    }
   }
  },
@@ -127,5 +127,5 @@
   "__cf_bm",
   "_cfuvid"
  ],
- "rows": 8811
+ "rows": 8820
 }
