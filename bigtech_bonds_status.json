@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:18:42+00:00",
+ "updated": "2026-12-19T06:54:00+00:00",
  "bonds": {
   "CRWV": {
    "cusip": "U2069EAA8",
@@ -119,7 +119,15 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "fred DGS1: HTTP Error 403: Forbidden",
+  "fred DGS2: HTTP Error 403: Forbidden",
+  "fred DGS3: HTTP Error 403: Forbidden",
+  "fred DGS5: HTTP Error 403: Forbidden",
+  "fred DGS7: HTTP Error 403: Forbidden",
+  "fred DGS10: HTTP Error 403: Forbidden",
+  "fred DGS20: HTTP Error 403: Forbidden"
+ ],
  "notes": [],
  "cookies": [
   "AppSession",
