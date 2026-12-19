@@ -2,21 +2,15 @@
  "tries": [
   {
    "name": "FRED 최신",
-   "rows": 786,
-   "first": "2023-12-18",
-   "last": "2026-12-16",
-   "header": [
-    "observation_date",
-    "BAMLH0A0HYM2"
-   ]
+   "error": "HTTP Error 403: Forbidden"
   }
  ],
  "spx": {
-  "rows": 6781,
+  "rows": 6782,
   "first": "2000-01-03",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
- "baa10y": 6736,
+ "baa10y": "HTTP Error 403: Forbidden",
  "gz": {
   "rows": 323,
   "last": "2026-11-01"
